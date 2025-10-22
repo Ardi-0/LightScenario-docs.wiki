@@ -3,7 +3,7 @@
 
 Welcome to the complete documentation for Light Manager Pro!
 
-### Quick Start Guide
+# Quick Start Guide
 
 **New to Light Manager Pro?** Start here:
 
