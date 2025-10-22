@@ -22,7 +22,7 @@ Documentation organized by the panels you see in Light Manager:
 3. **[Lighting Scenarios](Lighting-Scenarios)** - Create multiple lighting setups
 4. **[World Settings](World-Settings)** - HDRI and world environment
 5. **[Batch Operations](Batch-Operations)** - Multi-light management
-6. **[Collections & Colors](Collections-Colors)** - Organization tools
+6. **[Collections & Colors](Collections-and-Colors)** - Organization tools
 7. **[Light Linking](Light-Linking)** - Control light-object relationships
 
 ### Reference
@@ -123,7 +123,7 @@ Follow the panels in Blender's interface:
 **Setting up lighting:**
 1. [Main Panel](Main-Panel) - Add lights
 2. [Lights Hierarchy](Lights-Hierarchy) - Organize lights
-3. [Collections & Colors](Collections-Colors) - Color code
+3. [Collections & Colors](Collections-and-Colors) - Color code
 
 **Creating scenarios:**
 1. [Lighting Scenarios](Lighting-Scenarios) - Full workflow
@@ -137,7 +137,7 @@ Follow the panels in Blender's interface:
 
 **Batch management:**
 1. [Batch Operations](Batch-Operations) - Select and batch rename
-2. [Collections & Colors](Collections-Colors) - Organize into collections
+2. [Collections & Colors](Collections-and-Colors) - Organize into collections
 3. [Batch Operations](Batch-Operations) - Auto-organization
 
 ---
