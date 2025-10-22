@@ -115,37 +115,6 @@ Need help? Resources:
 
 ---
 
-## Documentation Organization
-
-### By Panel (Recommended)
-
-Follow the panels in Blender's interface:
-1. Main Panel → 2. Lights Hierarchy → 3. Lighting Scenarios → etc.
-
-### By Task
-
-**Setting up lighting:**
-1. [Main Panel](03-Main-Panel) - Add lights
-2. [Lights Hierarchy](05-Lights-Hierarchy) - Organize lights
-3. [Collections & Colors](09-Collections-and-Colors) - Color code
-
-**Creating scenarios:**
-1. [Lighting Scenarios](06-Lighting-Scenarios) - Full workflow
-2. [Main Panel](03-Main-Panel) - Add lights to scenario
-3. [Lights Hierarchy](05-Lights-Hierarchy) - View scenario lights
-
-**Working with HDRI:**
-1. [World Settings](04-World-Settings) - Load and adjust HDRI
-2. [Lighting Scenarios](06-Lighting-Scenarios) - Save as scenario
-3. [World Settings](04-World-Settings) - Fine-tune temperature/tint
-
-**Batch management:**
-1. [Batch Operations](08-Batch-Operations) - Select and batch rename
-2. [Collections & Colors](09-Collections-and-Colors) - Organize into collections
-3. [Batch Operations](08-Batch-Operations) - Auto-organization
-
----
-
 ## Version Information
 
 **Current Version**: 1.0.0
