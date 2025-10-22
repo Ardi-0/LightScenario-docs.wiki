@@ -10,7 +10,7 @@ This documentation is **organized by panel structure** - each wiki page matches 
 ## Quick Navigation
 
 ### Getting Started
-- [Installation](Installation) - Setup and requirements
+- [00 - Installation](Installation) - Setup and requirements
 - [Getting Started](Getting-Started) - First-time configuration and quick start
 
 ### Panel Documentation
