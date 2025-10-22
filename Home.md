@@ -14,7 +14,8 @@ Welcome to the complete documentation for Light Manager Pro!
 
 **Total time to productivity: ~35 minutes**
 
-This documentation is **organized by panel structure** - each wiki page matches a panel in Blender's N-panel sidebar, making it easy to find exactly what you need.
+### This documentation is **organized by panel structure** 
+each wiki page matches a panel in Blender's N-panel sidebar, making it easy to find exactly what you need.
 
 ---
 
