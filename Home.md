@@ -17,17 +17,17 @@ This documentation is **organized by panel structure** - each wiki page matches 
 
 Documentation organized by the panels you see in Light Manager:
 
-**[Main Panel](03-Main-Panel)** - Add lights, minimap, search filter
-**[World Settings](04-World-Settings)** - HDRI and world environment
-**[Lights Hierarchy](05-Lights-Hierarchy)** - View and manage all lights
-**[Lighting Scenarios](06-Lighting-Scenarios)** - Create multiple lighting setups
-**[Light Linking](07-Light-Linking)** - Control light-object relationships
-**[Batch Operations](08-Batch-Operations)** - Multi-light management
-**[Collections & Colors](09-Collections-and-Colors)** - Organization tools
+-**[Main Panel](03-Main-Panel)** - Add lights, minimap, search filter
+-**[World Settings](04-World-Settings)** - HDRI and world environment
+-**[Lights Hierarchy](05-Lights-Hierarchy)** - View and manage all lights
+-**[Lighting Scenarios](06-Lighting-Scenarios)** - Create multiple lighting setups
+-**[Light Linking](07-Light-Linking)** - Control light-object relationships
+-**[Batch Operations](08-Batch-Operations)** - Multi-light management
+-**[Collections & Colors](09-Collections-and-Colors)** - Organization tools
 
 ### Light Edit
 
-**[Light Edit]()
+-**[Light Edit](11-Light-Edit)** - Editing lights with shortcuts
 
 ### Reference
 - [Keyboard Shortcuts](Keyboard-Shortcuts) - Quick reference
