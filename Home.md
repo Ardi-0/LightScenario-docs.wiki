@@ -3,6 +3,19 @@
 
 Welcome to the complete documentation for Light Manager Pro!
 
+## Quick Start Guide
+
+**New to Light Manager Pro?** Start here:
+
+1. **[Installation](01-Installation)** - Install the addon (5 minutes)
+2. **[Getting Started](02-Getting-Started)** - Learn the interface (10 minutes)
+3. **[Main Panel](03-Main-Panel)** - Add your first lights (5 minutes)
+4. **[Lighting Scenarios](06-Lighting-Scenarios)** - Create your first scenario (15 minutes)
+
+**Total time to productivity: ~35 minutes**
+
+---
+
 This documentation is **organized by panel structure** - each wiki page matches a panel in Blender's N-panel sidebar, making it easy to find exactly what you need.
 
 ---
@@ -81,19 +94,6 @@ Perform operations on multiple lights at once. Rename, organize, and manage effi
 Control which objects are affected by specific lights for advanced artistic control.
 
 **[Read the full guide →](07-Light-Linking)**
-
----
-
-## Quick Start Guide
-
-**New to Light Manager Pro?** Start here:
-
-1. **[Installation](01-Installation)** - Install the addon (5 minutes)
-2. **[Getting Started](02-Getting-Started)** - Learn the interface (10 minutes)
-3. **[Main Panel](03-Main-Panel)** - Add your first lights (5 minutes)
-4. **[Lighting Scenarios](06-Lighting-Scenarios)** - Create your first scenario (15 minutes)
-
-**Total time to productivity: ~35 minutes**
 
 ---
 
