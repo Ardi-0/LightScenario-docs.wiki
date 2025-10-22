@@ -1,26 +1,30 @@
 ## Installation
 
 ### Requirements
-- **Blender 4.0 or higher**
-- Recommended: 8GB RAM minimum
-- Works with both EEVEE and Cycles
+- **Blender 4.0** or higher
+- Windows, macOS, or Linux
 
-### Install Steps
+### Installation Steps
 
-1. **Download** the addon `.zip` file from your purchase platform
-2. **Open Blender** (4.0+)
-3. Go to `Edit > Preferences > Add-ons`
-4. Click the `Install...` button (top right)
-5. Navigate to and select the downloaded `.zip` file
-6. **Enable** the addon by checking the checkbox next to "Light Manager Pro"
-7. **Save Preferences** (bottom left button)
+1. **Download** the addon `.zip` file
+2. **Open Blender**
+3. Go to **Edit → Preferences → Add-ons**
+4. Click **Install...** button
+5. Navigate to the downloaded `.zip` file
+6. Click **Install Add-on**
+7. **Enable** the addon by checking the checkbox next to "Light Manager Pro"
+8. Click **Save Preferences**
 
-**⚠️ Important:** Do NOT extract the .zip file - install it directly in Blender.
+### First Time Setup
 
-### Finding the Panel
+After installation:
 
-After installation, find Light Manager Pro in:
-
-**3D View > Sidebar (Press N) > Light Manager tab**
+1. **Find the addon** in the 3D Viewport sidebar (press `N` if hidden)
+2. Look for the **"Light Manager"** tab
+3. **Configure HDRI folder** (optional):
+   - Go to **Edit → Preferences → Add-ons**
+   - Find "Light Manager Pro"
+   - Expand the preferences
+   - Set your HDRI assets folder path
 
 ---

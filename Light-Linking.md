@@ -1,174 +1,296 @@
-## Light Linking
+## 🔗 Light Linking
 
-Control which lights affect which objects.
+**Location**: Seventh panel (below Collections & Colors)
 
-### What is Light Linking?
+**Requires**: Blender 4.3+ and Cycles or EEVEE Next render engine
 
-By default, all lights affect all objects. Light Linking lets you:
-- **Link lights** to specific objects only
+Control which objects are affected by specific lights. Create selective lighting for artistic control.
+
+### Requirements
+
+**Blender version**: 4.3.0 or higher
+**Render engine**: Cycles or EEVEE Next
+
+**Panel visibility:**
+- **Hidden** if Blender < 4.3
+- **Hidden** if using Workbench or other engines
+- **Visible** when requirements met
+
+### Light Linking Overview
+
+Light linking allows you to:
 - **Exclude objects** from specific lights
-- **Fine control** over complex scenes
-- **Faster renders** (lights ignore irrelevant objects)
+- **Create selective lighting** for hero objects
+- **Block light** on specific objects
+- **Advanced lighting control** beyond global illumination
 
-**Use Cases:**
-- Product rendering: Separate rim light just for product
-- Character lighting: Face light that doesn't affect background
-- Archviz: Interior lights don't affect exterior
-- Multi-object scenes: Different lighting per object
+**Use cases:**
+- Hero lighting (light only main character)
+- Background separation (don't light background)
+- Shadow control (block shadows on specific objects)
+- Artistic lighting (creative, non-realistic setups)
 
----
+### Collapsible Section
 
-### Understanding Inclusion vs Exclusion
+**Header**: "🔗 Light Linking" with linked icon
 
-**Two Modes:**
+**Click to expand/collapse:**
+- **Collapsed**: Clean interface
+- **Expanded**: Full controls shown
+- **Chevron icon**: Shows expansion state
 
-1. **Inclusion Mode** (Recommended)
-   - Light affects ONLY linked objects
-   - Everything else is unaffected
-   - More predictable
+### Selecting a Light
 
-2. **Exclusion Mode**
-   - Light affects ALL objects EXCEPT excluded ones
-   - Use when most objects should be lit
+Light linking controls appear when a light is selected.
 
----
+**Light selection priority:**
+1. **Active object**: Currently active light
+2. **Selected object**: First selected light
+3. **No light**: Show selection message
 
-### Creating Light Links
+**Selection message:**
+- "Select a light to manage light linking"
+- Appears when no light selected
 
-#### Method 1: Quick Link (Simple)
+### Light Linking Header
 
-**Link selected lights to selected objects:**
+Shows selected light information.
 
-1. **Select your objects** (e.g., your main product)
-2. **Shift-click to add lights** to selection
-3. Go to **"Light Linking"** section in panel
-4. Click **"Link Selected Lights to Objects"**
+**Display:**
+- **Light name**: Name of selected light
+- **Light type icon**: Point, Spot, Sun, or Area icon
+- **Colored box**: Distinguishes from other UI
 
-✅ Now those lights only affect those objects!
+### Initialize Light Linking
 
----
+**Required**: Before first use on a light
 
-#### Method 2: Collection Linking
+**Button**: "Initialize Light Linking" (green/add icon)
 
-**Link lights to entire collections:**
+**What it does:**
+1. **Creates receiver collection**: Objects this light affects
+2. **Creates blocker collection**: Objects that block this light
+3. **Links light**: Connects light to collections
+4. **Sets up system**: Prepares for light linking
 
-1. Ensure objects are in a collection
-2. **Select lights**
-3. Go to Light Linking section
-4. **Choose collection** from dropdown
-5. Click **"Link to Collection"**
+**Naming convention:**
+- Receiver: "[LightName]_Receivers"
+- Blocker: "[LightName]_Blockers"
 
-✅ Lights affect all objects in that collection!
+**Info message**: "💡 Control which objects this light affects"
 
-**💡 Pro Tip**: Use collections for organized workflows.
+**One-time action**: Only needed once per light
 
----
+### Light Linking Controls
 
-#### Method 3: Manual Linking Panel
+**Available after initialization**
 
-**For precise control:**
+#### Receiver Collection
 
-1. Go to Light Linking section
-2. Find **"Light-Object Relationships"** panel
-3. Each light shows:
-   - Light name
-   - Linked/Excluded objects list
-   - Add/Remove buttons
-4. **Click "+"** to add object to light
-5. **Click "-"** to remove object from light
+**What it is**: Objects that receive light from this light
 
----
+**Controls:**
+- **Collection selector**: Choose or create collection
+- **Current collection**: Shows "[LightName]_Receivers"
+- **Modify**: Add/remove objects in outliner
 
-### Step-by-Step Examples
+**How it works:**
+- **Objects in collection**: Receive light
+- **Objects NOT in collection**: Don't receive light (by default)
+- **Empty collection**: Light affects all objects
 
-#### Example 1: Product with Rim Light
+#### Blocker Collection
 
-**Goal**: Create a rim light that ONLY affects the product, not the background.
+**What it is**: Objects that block light but don't receive it
 
-1. **Setup**: Product on pedestal with background plane
-2. **Create rim light** behind product
-3. **Select rim light only**
-4. In Light Linking panel:
-   - Click **"Add Object"**
-   - Select your product from list
-   - Click confirm
-5. **Test**: Rim light now only lights the product!
+**Controls:**
+- **Collection selector**: Choose or create collection
+- **Current collection**: Shows "[LightName]_Blockers"
+- **Modify**: Add/remove objects in outliner
 
-**Result**: Clean rim lighting without affecting background.
+**How it works:**
+- **Objects in collection**: Block light, cast shadows
+- **Not affected**: Don't receive light themselves
+- **Shadow casters**: Create shadows on receivers
 
----
+### Light Linking Workflow
 
-#### Example 2: Multi-Object Scene
+#### Basic Setup: Selective Lighting
 
-**Goal**: Each object has its own key light.
+**Goal**: Light only the hero character, not background
 
-1. **Setup**: 3 products in scene (A, B, C)
-2. **Create 3 key lights** (Light_A, Light_B, Light_C)
-3. **Link Light_A** to Product A only
-4. **Link Light_B** to Product B only
-5. **Link Light_C** to Product C only
-6. **Add fill lights** with no linking (affects all)
+1. **Select** the key light
+2. **Initialize** light linking (if not already done)
+3. **Go to Outliner**
+4. **Find** "[LightName]_Receivers" collection
+5. **Link hero object** to receivers collection:
+   - Select hero object
+   - Press **M** → Link to Collection
+   - Choose receivers collection
+6. **Result**: Light only affects hero
 
-**Result**: Independent control over each product's lighting.
+#### Advanced Setup: Background Separation
 
----
+**Goal**: Separate foreground and background lighting
 
-### Managing Light Links
+**Foreground lights:**
+1. **Create collection**: "Foreground_Objects"
+2. **Add hero objects** to collection
+3. **Select each foreground light**
+4. **Initialize light linking**
+5. **Set receiver collection** to "Foreground_Objects"
 
-#### View Current Links
+**Background lights:**
+1. **Create collection**: "Background_Objects"
+2. **Add background objects** to collection
+3. **Select each background light**
+4. **Initialize light linking**
+5. **Set receiver collection** to "Background_Objects"
 
-1. Go to Light Linking section
-2. Expand **"Current Links"** panel
-3. See all light-object relationships
-4. Format: "Light Name → Object Name"
+**Result**: Complete control of fore/background lighting
 
-#### Clear All Links for a Light
+#### Shadow Control
 
-1. Select light
-2. Click **"Clear All Links"** button
-3. Light now affects all objects again (default)
+**Goal**: Object casts shadow but doesn't receive light
 
-#### Clear All Links in Scene
+1. **Select light**
+2. **Initialize light linking**
+3. **Add object to blocker collection**
+4. **Remove from receiver collection** (if present)
+5. **Result**: Object blocks light, creates shadow, but stays dark
 
-1. Go to Light Linking section
-2. Click **"Clear All Scene Links"**
-3. ⚠️ Confirmation required
-4. All lights return to default (affect everything)
+### Light Linking Modes
 
----
+#### Mode 1: Inclusive (Whitelist)
 
-### Light Linking Best Practices
+**Setup**: Add specific objects to receiver collection
 
-✅ **DO:**
-- Use collections for large scenes
-- Name lights clearly (RimLight_ProductA)
-- Start simple: Link one light at a time
-- Test renders frequently
-- Document complex linking setups
+**Behavior**: Only objects in collection receive light
 
-❌ **DON'T:**
-- Create overly complex linking (hard to manage)
-- Forget to check render results
-- Link lights to hidden objects (confusing)
-- Mix linking modes randomly
+**Use case**: Hero lighting, selective illumination
 
-**💡 Workflow Tip:**
-1. Set up basic scene lighting (affects all)
-2. Add fill/ambient (affects all)
-3. Add accent/rim lights (linked to specific objects)
-4. Fine-tune each light independently
+**Example**:
+- Receiver: [Hero, Prop1, Prop2]
+- Result: Only hero and props lit, rest of scene dark from this light
 
----
+#### Mode 2: Exclusive (Blacklist)
 
-### Troubleshooting Light Linking
+**Setup**: Add specific objects to blocker collection
 
-**Problem**: Light doesn't affect anything
-- **Solution**: Check if light has links - clear them to reset
+**Behavior**: All objects receive light EXCEPT blockers
 
-**Problem**: Can't see linking effect
-- **Solution**: Ensure viewport shading shows lighting (Solid/Material/Rendered)
+**Use case**: Excluding background from light
 
-**Problem**: Light affects wrong objects
-- **Solution**: Clear links, start over with clearer naming
+**Example**:
+- Blocker: [Background, Floor]
+- Result: Everything lit except background and floor
+
+#### Mode 3: Combined
+
+**Setup**: Use both receiver and blocker collections
+
+**Behavior**: Complex control with inclusions and exclusions
+
+**Use case**: Advanced artistic lighting
+
+**Example**:
+- Receiver: [Character, Props]
+- Blocker: [Character_Hair]
+- Result: Light affects character and props, but not hair
+
+### Collection Management
+
+#### Creating New Collections for Linking
+
+1. **In Outliner**: New Collection button
+2. **Name descriptively**: "Hero_Receivers", "Shadow_Blockers"
+3. **Add objects**: Link objects to collection
+4. **Assign to light**: Select collection in light linking controls
+
+#### Reusing Collections
+
+**Advantages:**
+- **Multiple lights**: Use same receiver collection
+- **Consistency**: All lights affect same objects
+- **Easy updates**: Modify collection, affects all lights
+
+**Example**:
+Create "Hero_Group" collection
+- Light 1 receivers: "Hero_Group"
+- Light 2 receivers: "Hero_Group"
+- Light 3 receivers: "Hero_Group"
+- Add object to "Hero_Group" → All 3 lights affect it
+
+### Light Linking Tips
+
+#### Performance Considerations
+
+**Light linking has minimal performance impact:**
+- Modern render engines optimized
+- Collection-based system is efficient
+- Use freely for artistic control
+
+**Best practices:**
+- **Reuse collections**: Don't create one per light unless needed
+- **Organize collections**: Keep structure clean
+- **Name clearly**: Know what each collection does
+
+#### Common Patterns
+
+**Studio photography:**
+- Key light → Hero only
+- Fill light → Hero only
+- Rim light → Hero only
+- Background light → Background only
+
+**Architectural visualization:**
+- Interior lights → Interior objects only
+- Exterior lights → Exterior objects only
+- Accent lights → Feature objects only
+
+**Character lighting:**
+- Face light → Character head only
+- Eye light → Character eyes only
+- Body light → Character body, props
+
+#### Troubleshooting Light Linking
+
+**Object not receiving light:**
+1. **Check receiver collection**: Object must be in collection
+2. **Check blocker collection**: Object must NOT be in blocker
+3. **Verify light is initialized**: Initialize button should not be visible
+4. **Check render engine**: Must be Cycles or EEVEE Next
+
+**Too many shadows:**
+1. **Check blocker collections**: Remove unwanted shadow casters
+2. **Adjust shadow settings**: On light itself
+3. **Use shadow catcher**: For ground planes
+
+**Light affects everything:**
+1. **Check collections**: Receiver collection might be empty
+2. **Empty = all objects**: Default behavior
+3. **Add objects to receiver**: To enable selective lighting
+
+### Light Linking Limitations
+
+**Blender version:**
+- **Requires 4.3+**: Feature not available in older versions
+- **Check preferences**: Panel auto-hides if not available
+
+**Render engines:**
+- **Cycles**: Full support
+- **EEVEE Next**: Full support
+- **EEVEE (legacy)**: No support
+- **Workbench**: No support
+
+**Compatibility:**
+- **Collections only**: Cannot link individual objects directly
+- **No nested linking**: Collection hierarchy not evaluated
+- **One receiver, one blocker per light**: Cannot have multiple
+
+**Workflow:**
+- **Cannot undo initialization**: Collections created permanently
+- **Manual collection management**: Must use outliner
+- **Name changes**: Doesn't auto-update collection names
 
 ---

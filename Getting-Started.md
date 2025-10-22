@@ -1,27 +1,21 @@
 ## Getting Started
 
-### First Time Setup
+### Quick Start
 
-1. **Open the Panel**: Press `N` in 3D View, click "Light Manager" tab
-2. **Configure HDRI Path** (optional):
-   - Go to `Edit > Preferences > Add-ons`
-   - Find "Light Manager Pro"
-   - Expand addon preferences
-   - Set "HDRI Assets Folder" to your HDRI library location
-3. **Configure Light Editing Hotkeys** (optional):
-   - In addon preferences, set custom hotkeys for fast light editing
+1. **Open the N-panel** (press `N` in 3D Viewport)
+2. **Click the "Light Manager" tab**
+3. **Add your first light** using the "Add Lights" buttons
+4. **Explore the panels** below - each section is collapsible
 
-### Panel Overview
+### Interface Overview
 
-The Light Manager Pro panel is organized into sections:
-
-- **🌍 World & HDRI Manager** - HDRI loading and color control
-- **🎭 Lighting Scenarios** - Create and manage lighting setups
-- **💡 Lights Hierarchy** - Browse and organize scene lights
-- **🔗 Light Linking** - Control light-object relationships
-- **📦 Batch Operations** - Multi-light operations
-- **📁 Collections** - Light organization tools
-
-Click section headers to expand/collapse.
+The addon is organized into collapsible panels:
+- **Main Panel**: Add lights, minimap, search filter
+- **Lights Hierarchy**: View and manage all lights
+- **Lighting Scenarios**: Create multiple lighting setups
+- **World Settings**: HDRI and world environment
+- **Batch Operations**: Multi-light management
+- **Collections & Colors**: Organization tools
+- **Light Linking**: Control light-object relationships
 
 ---

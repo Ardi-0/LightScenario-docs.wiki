@@ -1,277 +1,316 @@
-## Batch Operations
+## ⚡ Batch Operations
 
-Powerful tools for managing multiple lights simultaneously.
+**Location**: Fifth panel (below World Settings)
 
-### What are Batch Operations?
+Perform operations on multiple lights at once. Save time when managing complex lighting setups.
 
-Instead of editing lights one-by-one:
-- **Select multiple lights**
-- **Apply operations** to all at once
-- **Save time** on repetitive tasks
-- **Consistency** across lights
+### Visibility Section
 
-**Categories:**
-- Color operations
-- Power/Energy operations
-- Organization operations
-- Selection operations
-- Visibility operations
+Controls for showing/hiding selected lights.
 
----
+**Header**: "👁️ Visibility (X)" - X = number of selected lights
 
-### Batch Selection
+#### Toggle View Button
 
-**Select multiple lights quickly** before operations.
+**Action**: Toggles viewport visibility for selected lights
 
-#### Select by Type
+**Behavior:**
+- **All visible**: Clicking hides all selected
+- **All hidden**: Clicking shows all selected
+- **Mixed state**: Clicking makes all visible
 
-1. Go to **"Batch Operations"** section
-2. **Click "Select by Type"** dropdown:
-   - Area Lights
-   - Point Lights
-   - Spot Lights
-   - Sun Lights
-   - All Lights
-3. All lights of that type are selected
+**Icon**: Eye icon (HIDE_OFF)
 
-#### Select by Name Pattern
+**Use cases:**
+- Hide rim lights to focus on key lights
+- Show only lights being worked on
+- Temporarily hide distracting lights
 
-**Select lights with similar names:**
+#### Toggle Render Button
 
-1. Click **"Select by Name"**
-2. Enter pattern (e.g., "Key_*" or "*_Fill")
-3. Click **"Select"**
-4. All matching lights selected
+**Action**: Toggles render visibility for selected lights
 
-**Patterns:**
-- `*` = any characters
-- `Key_*` = Starts with "Key_"
-- `*_Fill` = Ends with "_Fill"
-- `*Light*` = Contains "Light"
+**Behavior:**
+- **All enabled**: Clicking disables all selected
+- **All disabled**: Clicking enables all selected
+- **Mixed state**: Clicking enables all
 
-#### Select by Collection
+**Icon**: Camera icon (RESTRICT_RENDER_OFF)
 
-1. Click **"Select by Collection"**
-2. Choose collection from dropdown
-3. All lights in that collection selected
+**Use cases:**
+- Disable lights for test renders
+- Enable only hero lights for quick previews
+- Toggle light groups for render comparisons
 
----
+#### Isolate Button
 
-### Color Operations
+**Action**: Hides ALL other lights, shows only selected
 
-#### Apply Color to All
+**What happens:**
+1. **Hides**: All lights not selected
+2. **Shows**: All selected lights
+3. **Viewport only**: Doesn't affect render visibility
 
-**Set same color for multiple lights:**
+**Icon**: Light bulb icon
 
-1. **Select lights** (use batch selection)
-2. Go to **"Color Operations"** subsection
-3. **Choose color** using color picker
-4. Click **"Apply Color"**
+**Use cases:**
+- Focus on specific light group
+- Test individual light contribution
+- Isolate problematic lights for adjustment
 
-✅ All selected lights now have that color!
+**Tip**: Info text reminds you can use eye icons in hierarchy for individual control
 
----
+### Batch Rename Section
 
-#### Randomize Colors
+Powerful tools for renaming multiple lights at once.
 
-**Add variety to multiple lights:**
+**Header**: "🏷️ Batch Rename"
 
-1. Select lights
-2. Click **"Randomize Colors"**
-3. **Options:**
-   - Hue Range: How varied (0.0 = similar, 1.0 = full rainbow)
-   - Saturation: How colorful (0.0 = white, 1.0 = vivid)
-   - Value: How bright (0.0 = black, 1.0 = bright)
-4. Click **"Randomize"**
+#### When No Lights Selected
 
-**Result**: Each light gets a random color within your parameters.
+Shows information about rename modes:
+- **Pattern + Numbers**: Sequential naming
+- **Find & Replace**: Search and replace text
+- **Add Prefix/Suffix**: Add text to beginning/end
+- **Type/Collection Prefix**: Add type or collection name
 
----
+#### Add Type Button
 
-#### Color Gradient
-
-**Create smooth color transition across lights:**
-
-1. Select lights in order (selection order matters!)
-2. Click **"Color Gradient"**
-3. **Set Start Color** (first light)
-4. **Set End Color** (last light)
-5. Click **"Apply Gradient"**
-
-**Result**: Smooth color transition from first to last selected light.
-
-**💡 Example**: Red → Orange → Yellow sunrise effect across 5 lights.
-
----
-
-#### Color Ramp
-
-**Apply color ramp from textures:**
-
-1. Create color ramp texture (in Shader Editor)
-2. Select lights
-3. Click **"Apply Color Ramp"**
-4. Choose texture from dropdown
-5. Click **"Apply"**
-
-**Result**: Each light samples a different point on the ramp.
-
----
-
-### Power Operations
-
-#### Adjust Power (All)
-
-**Change energy for multiple lights:**
-
-1. Select lights
-2. Go to **"Power Operations"**
-3. **Choose mode:**
-   - **Set**: Replace power value
-   - **Add**: Increase by amount
-   - **Multiply**: Scale by factor
-4. Enter value
-5. Click **"Apply"**
+**Action**: Adds light type prefix to selected light names
 
 **Examples:**
-- Set all to 100W: Mode=Set, Value=100
-- Increase all by 50W: Mode=Add, Value=50
-- Double all: Mode=Multiply, Value=2.0
-- Halve all: Mode=Multiply, Value=0.5
+- "KeyLight" → "SPOT_KeyLight"
+- "FillLight" → "AREA_FillLight"
+- "Backlight" → "POINT_Backlight"
 
----
+**Rename mode**: `TYPE_PREFIX`
 
-#### Randomize Power
+**Use cases:**
+- Identify light types quickly
+- Organize lights by type
+- Export with type information
 
-**Add variation to light intensity:**
+#### Add Collection Button
 
-1. Select lights
-2. Click **"Randomize Power"**
-3. **Set range:**
-   - Minimum: Lowest power value
-   - Maximum: Highest power value
-4. Click **"Randomize"**
+**Action**: Adds collection name prefix to selected light names
 
-**Example**: Min=50, Max=150 → Each light gets random value between 50-150W.
+**Examples:**
+- Light in "Studio_Lights" → "Studio_Lights_Light"
+- Light in "Exterior" → "Exterior_Light"
 
----
+**Rename mode**: `COLLECTION_PREFIX`
 
-#### Power Distribution
+**Use cases:**
+- Group lights by collection
+- Track collection membership
+- Export organization
 
-**Evenly distribute power across lights:**
+#### Advanced Rename Button
 
-1. Select lights (e.g., 4 lights)
-2. Click **"Distribute Power"**
-3. **Enter total power** (e.g., 400W)
-4. Click **"Distribute"**
+**Action**: Opens comprehensive rename dialog
 
-**Result**: Each light gets equal share (4 lights × 100W = 400W total).
+**Button**: "Advanced Rename..." with preferences icon
+- **Scale**: Slightly larger (1.1x)
+- **Icon**: Settings/preferences gear
 
-**💡 Use Case**: Ensure consistent illumination from multiple sources.
+**Opens popup with all rename options:**
 
----
+##### Pattern Rename Mode
 
-#### Clamp Power
+Replace entire name with pattern and numbering.
 
-**Limit power values within range:**
+**Settings:**
+- **Pattern**: Base name (e.g., "Studio_Light")
+- **Start number**: First number to use (default: 1)
+- **Padding**: Number of digits (default: 2)
 
-1. Select lights
-2. Click **"Clamp Power"**
-3. **Set limits:**
-   - Min: Minimum allowed power
-   - Max: Maximum allowed power
-4. Click **"Clamp"**
+**Example:**
+Pattern: "Key_Light"
+Start: 1
+Padding: 3
 
-**Result**: Lights below min are raised to min, above max are lowered to max.
+Results:
+- "Key_Light_001"
+- "Key_Light_002"
+- "Key_Light_003"
 
-**💡 Use Case**: Prevent overly dim or bright lights after randomization.
+**Use case**: Complete renaming of light group
 
----
+##### Find & Replace Mode
 
-### Organization Operations
+Search for text and replace it.
 
-#### Auto-Organize by Prefix
+**Settings:**
+- **Find**: Text to search for
+- **Replace**: Text to replace with
+- **Case sensitive**: Optional checkbox
 
-**Create collections based on light name prefixes:**
+**Example:**
+Find: "old"
+Replace: "new"
 
-1. Select lights (names like "Key_Light1", "Key_Light2", "Fill_Light1")
-2. Click **"Organize by Prefix"**
-3. Enter **separator character** (default: `_`)
-4. Click **"Organize"**
+"old_keylight" → "new_keylight"
 
-**Result:**
-- Collection "Key" created with Key_Light1, Key_Light2
-- Collection "Fill" created with Fill_Light1
+**Use case**: Batch update naming convention
 
-**💡 Naming Convention**: Use `Type_Description` format.
+##### Add Prefix Mode
 
----
+Add text to the beginning of names.
 
-#### Auto-Organize by Suffix
+**Setting:**
+- **Prefix**: Text to add
 
-**Same as prefix, but uses end of name:**
+**Example:**
+Prefix: "Scene1_"
 
-1. Select lights (names like "ProductA_Key", "ProductB_Key")
-2. Click **"Organize by Suffix"**
-3. Enter separator (default: `_`)
-4. Click **"Organize"**
+"KeyLight" → "Scene1_KeyLight"
 
-**Result**: Collection "Key" with both ProductA_Key and ProductB_Key.
+**Use case**: Namespace lights by scene/shot
 
----
+##### Add Suffix Mode
 
-### Visibility Operations
+Add text to the end of names.
 
-#### Show All Lights
+**Setting:**
+- **Suffix**: Text to add
 
-**Make all lights visible in viewport:**
+**Example:**
+Suffix: "_v01"
 
-1. Click **"Show All Lights"** button
-2. All lights in scene become visible
+"KeyLight" → "KeyLight_v01"
 
-**💡 Use Case**: After hiding lights for cleaner viewport, show all again.
+**Use case**: Versioning or tagging
 
-#### Hide All Lights
+##### Type Prefix Mode
 
-**Hide all lights in viewport:**
+Same as quick "Add Type" button, but in dialog.
 
-1. Click **"Hide All Lights"**
-2. All lights hidden (still render!)
+##### Collection Prefix Mode
 
-**💡 Use Case**: Clean up viewport while working on modeling/texturing.
+Same as quick "Add Collection" button, but in dialog.
 
-**⚠️ Note**: Lights still render even when hidden in viewport.
+**Info text**: Shows "💡 X lights ready to rename"
 
----
+### Auto Organization Section
 
-### Batch Operations Best Practices
+Automatically organize lights into collections.
 
-✅ **DO:**
-- Select carefully before batch operations
-- Use Undo (`Ctrl+Z`) if operation wasn't what you wanted
-- Name lights consistently for easier batch selection
-- Test on a few lights before applying to all
-- Use batch operations for repetitive tasks
+**Header**: "🔧 Auto Organization"
 
-❌ **DON'T:**
-- Apply batch operations without selecting (affects nothing)
-- Forget you can Undo
-- Batch modify lights in locked collections
-- Use extreme randomization values (creates chaos)
+#### When No Lights Exist
 
-**💡 Workflow Tips:**
+Shows: "No lights to organize" info message
 
-**Quick Setup:**
-1. Add multiple lights
-2. Batch select by type
-3. Apply base color
-4. Randomize power slightly (±20%)
-5. Organize into collections
+#### Organization Methods
 
-**Maintenance:**
-1. Select all lights
-2. Clamp power (min=10, max=1000)
-3. Organize by prefix
-4. Save file
+Three buttons for different organization strategies:
+
+##### By Type
+
+**Button**: "By Type" with light icon
+
+**What it does:**
+1. **Creates collections** for each light type:
+   - "POINT_Lights"
+   - "SPOT_Lights"
+   - "SUN_Lights"
+   - "AREA_Lights"
+2. **Moves lights** to corresponding collections
+3. **Preserves** existing collection colors
+4. **Safe**: Doesn't delete collections
+
+**Use case**: Standard organization by light type
+
+##### By Prefix
+
+**Button**: "By Prefix" with sort-alpha icon
+
+**What it does:**
+1. **Analyzes light names** for text before `_` or space
+2. **Creates collections** for each prefix found
+3. **Moves lights** to prefix collections
+
+**Examples:**
+- "Key_Light_01" → Collection: "Key"
+- "Fill Left" → Collection: "Fill"
+- "Rim_Back_Right" → Collection: "Rim"
+
+**Use case**: Organize by naming convention
+
+##### By Suffix
+
+**Button**: "By Suffix" with sort-size icon
+
+**What it does:**
+1. **Analyzes light names** for text after last `_` or space
+2. **Creates collections** for each suffix found
+3. **Moves lights** to suffix collections
+
+**Examples:**
+- "Light_Key_01" → Collection: "01"
+- "Studio Left" → Collection: "Left"
+- "Spot_Main_A" → Collection: "A"
+
+**Use case**: Organize by light groups/sides
+
+#### Organization Info
+
+Helpful information shown below buttons:
+- "💡 Organization methods:"
+- "• Type: Groups by light type (SPOT, AREA, etc.)"
+- "• Prefix: Groups by text before _ or space"
+- "• Suffix: Groups by text after _ or space"
+
+### Batch Operations Tips
+
+#### Selection Strategies
+
+**Select all lights:**
+1. Press `A` in 3D Viewport (Select All)
+2. Invert selection to keep only lights
+
+**Select by type:**
+1. Select one light of desired type
+2. Shift + G → Type
+
+**Select by collection:**
+1. Click collection in hierarchy
+2. Hold Shift, click lights
+
+**Select by name pattern:**
+1. Use Select → Select Pattern
+2. Enter pattern (e.g., "Key*")
+
+#### Efficient Workflows
+
+**Studio setup naming:**
+1. Select all studio lights
+2. "Add Type" for type prefixes
+3. "By Prefix" to organize
+
+**Scene organization:**
+1. Name lights with prefixes (e.g., "Hero_", "Bg_")
+2. "By Prefix" to auto-organize
+3. Color code collections
+
+**Version control:**
+1. Select lights for version
+2. Advanced Rename → Add Suffix "_v01"
+3. Duplicate and iterate
+
+#### Best Practices
+
+1. **Name before organizing**: Clear names = better organization
+2. **Use consistent patterns**: Helps auto-organization
+3. **Test on few lights first**: Verify rename results
+4. **Save before batch operations**: Safety net for mistakes
+5. **Combine methods**: Type + Prefix for detailed organization
+
+### Batch Operation Limitations
+
+- **Selection required**: Most operations need selected lights
+- **Undo support**: Limited for some batch operations
+- **Collection conflicts**: Existing collections preserved
+- **Name uniqueness**: Blender enforces unique names with .001 suffix
 
 ---

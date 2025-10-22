@@ -1,69 +1,165 @@
 # Light Manager Pro - Documentation
-
 **Version 1.0.0** | By Ardidraws
 
 Welcome to the complete documentation for Light Manager Pro!
 
+This documentation is **organized by panel structure** - each wiki page matches a panel in Blender's N-panel sidebar, making it easy to find exactly what you need.
+
 ---
 
-## 📚 Documentation Sections
+## Quick Navigation
 
 ### Getting Started
-- [Installation](Installation)
-- [Getting Started](Getting-Started)
+- [Installation](Installation) - Setup and requirements
+- [Getting Started](Getting-Started) - First-time configuration and quick start
 
-### Core Features
-- [Lighting Scenarios System](Lighting-Scenarios-System) - Create and manage multiple lighting setups
-- [HDRI Manager](HDRI-Manager) - Professional HDRI workflow with color controls
-- [Fast Light Editing](Fast-Light-Editing) - Interactive modal light editing
-- [Light Linking](Light-Linking) - Control light-object relationships
-- [Batch Operations](Batch-Operations) - Multi-light management tools
-- [Collection Management](Collection-Management) - Organize lights into collections
+### Panel Documentation
+
+Documentation organized by the panels you see in Light Manager:
+
+1. **[Main Panel](Main-Panel)** - Add lights, minimap, search filter
+2. **[Lights Hierarchy](Lights-Hierarchy)** - View and manage all lights
+3. **[Lighting Scenarios](Lighting-Scenarios)** - Create multiple lighting setups
+4. **[World Settings](World-Settings)** - HDRI and world environment
+5. **[Batch Operations](Batch-Operations)** - Multi-light management
+6. **[Collections & Colors](Collections-Colors)** - Organization tools
+7. **[Light Linking](Light-Linking)** - Control light-object relationships
 
 ### Reference
-- [Tips & Tricks](Tips-and-Tricks) - Workflow optimization
 - [Keyboard Shortcuts](Keyboard-Shortcuts) - Quick reference
 - [Troubleshooting](Troubleshooting) - Common issues and solutions
 
 ---
 
-## 🎯 Quick Start
+## How to Use This Wiki
 
-New to Light Manager Pro? Start here:
+### Finding Panel Documentation
 
-1. **[Installation](Installation)** - Set up the addon
-2. **[Getting Started](Getting-Started)** - First-time configuration
-3. **[Lighting Scenarios](Lighting-Scenarios-System)** - Core feature walkthrough
+1. **Open Blender** and find the Light Manager tab (press `N` if sidebar is hidden)
+2. **Look at panel name** you want to learn about
+3. **Search wiki** for that exact panel name
+4. **Read panel-specific** documentation
+
+**Example:**
+- See "🎬 Lighting Scenarios" panel in Blender
+- Open [Lighting Scenarios](Lighting-Scenarios) wiki page
+- Find detailed documentation for that panel
+
+### Documentation Structure
+
+Each panel page includes:
+- **Panel overview**: What the panel does
+- **All controls**: Every button and setting explained
+- **Step-by-step workflows**: How to use features
+- **Tips and best practices**: Expert advice
+- **Troubleshooting**: Common issues for that panel
 
 ---
 
-## 💡 Most Common Operations
+## Key Features
 
-| Task | Documentation Page |
-|------|-------------------|
-| Create lighting scenario | [Lighting Scenarios](Lighting-Scenarios-System#creating-your-first-scenario) |
-| Load HDRI with color control | [HDRI Manager](HDRI-Manager#loading-an-hdri) |
-| Fast light editing | [Fast Light Editing](Fast-Light-Editing#using-fast-edit-mode) |
-| Link light to object | [Light Linking](Light-Linking#creating-light-links) |
-| Batch color operations | [Batch Operations](Batch-Operations#color-operations) |
+### 🎬 Lighting Scenarios
+Create and manage multiple lighting setups in one scene. Switch between Day, Night, Studio setups instantly.
+
+**[Read the full guide →](Lighting-Scenarios)**
+
+### 🌍 World Settings
+Professional HDRI workflow with Temperature and Tint controls for color grading your environment.
+
+**[Read the full guide →](World-Settings)**
+
+### ⚡ Batch Operations
+Perform operations on multiple lights at once. Rename, organize, and manage efficiently.
+
+**[Read the full guide →](Batch-Operations)**
+
+### 🔗 Light Linking (Blender 4.3+)
+Control which objects are affected by specific lights for advanced artistic control.
+
+**[Read the full guide →](Light-Linking)**
 
 ---
 
-## 🛒 Purchase
+## Quick Start Guide
+
+**New to Light Manager Pro?** Start here:
+
+1. **[Installation](Installation)** - Install the addon (5 minutes)
+2. **[Getting Started](Getting-Started)** - Learn the interface (10 minutes)
+3. **[Main Panel](Main-Panel)** - Add your first lights (5 minutes)
+4. **[Lighting Scenarios](Lighting-Scenarios)** - Create your first scenario (15 minutes)
+
+**Total time to productivity: ~35 minutes**
+
+---
+
+## Purchase Light Manager Pro
 
 Light Manager Pro is available on:
-- [Blender Market (Superhive)](YOUR_BLENDER_MARKET_LINK)
+- [Blender Market](YOUR_BLENDER_MARKET_LINK)
 - [Gumroad](YOUR_GUMROAD_LINK)
 
 ---
 
-## 🆘 Support
+## Support
 
+Need help? Resources:
+- **This Wiki**: Comprehensive documentation
+- **Platform Support**: Contact through purchase platform
 - **Email**: [YOUR EMAIL]
 - **Discord**: [YOUR DISCORD]
-- **Platform Support**: Contact through purchase platform
 
 ---
 
-*Documentation for Light Manager Pro v1.0.0*
+## Documentation Organization
+
+### By Panel (Recommended)
+
+Follow the panels in Blender's interface:
+1. Main Panel → 2. Lights Hierarchy → 3. Lighting Scenarios → etc.
+
+### By Task
+
+**Setting up lighting:**
+1. [Main Panel](Main-Panel) - Add lights
+2. [Lights Hierarchy](Lights-Hierarchy) - Organize lights
+3. [Collections & Colors](Collections-Colors) - Color code
+
+**Creating scenarios:**
+1. [Lighting Scenarios](Lighting-Scenarios) - Full workflow
+2. [Main Panel](Main-Panel) - Add lights to scenario
+3. [Lights Hierarchy](Lights-Hierarchy) - View scenario lights
+
+**Working with HDRI:**
+1. [World Settings](World-Settings) - Load and adjust HDRI
+2. [Lighting Scenarios](Lighting-Scenarios) - Save as scenario
+3. [World Settings](World-Settings) - Fine-tune temperature/tint
+
+**Batch management:**
+1. [Batch Operations](Batch-Operations) - Select and batch rename
+2. [Collections & Colors](Collections-Colors) - Organize into collections
+3. [Batch Operations](Batch-Operations) - Auto-organization
+
+---
+
+## Version Information
+
+**Current Version**: 1.0.0
+**Release Date**: 2025
+**Blender Requirement**: 4.0 or higher
+**Light Linking Requirement**: 4.3 or higher (optional feature)
+
+---
+
+## About
+
+**Developer**: Ardidraws
+**License**: GPL v3 with commercial terms
+**Credits**: See [Credits](CREDITS.txt) for attribution
+
+---
+
+*Happy Lighting!* 💡
+
+*Documentation organized by panel structure for easy navigation*
 *© 2025 Ardidraws*
