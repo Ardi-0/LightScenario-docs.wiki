@@ -10,24 +10,24 @@ This documentation is **organized by panel structure** - each wiki page matches 
 ## Quick Navigation
 
 ### Getting Started
-- [Installation](Installation) - Setup and requirements
-- [Getting Started](Getting-Started) - First-time configuration and quick start
+- [Installation](01-Installation) - Setup and requirements
+- [Getting Started](02-Getting-Started) - First-time configuration and quick start
 
 ### Panel Documentation
 
 Documentation organized by the panels you see in Light Manager:
 
-1. **[Main Panel](Main-Panel)** - Add lights, minimap, search filter
-2. **[Lights Hierarchy](Lights-Hierarchy)** - View and manage all lights
-3. **[Lighting Scenarios](Lighting-Scenarios)** - Create multiple lighting setups
-4. **[World Settings](World-Settings)** - HDRI and world environment
-5. **[Batch Operations](Batch-Operations)** - Multi-light management
-6. **[Collections & Colors](Collections-and-Colors)** - Organization tools
-7. **[Light Linking](Light-Linking)** - Control light-object relationships
+1. **[Main Panel](03-Main-Panel)** - Add lights, minimap, search filter
+2. **[Lights Hierarchy](04-Lights-Hierarchy)** - View and manage all lights
+3. **[Lighting Scenarios](05-Lighting-Scenarios)** - Create multiple lighting setups
+4. **[World Settings](06-World-Settings)** - HDRI and world environment
+5. **[Batch Operations](07-Batch-Operations)** - Multi-light management
+6. **[Collections & Colors](08-Collections-and-Colors)** - Organization tools
+7. **[Light Linking](09-Light-Linking)** - Control light-object relationships
 
 ### Reference
-- [Keyboard Shortcuts](Keyboard-Shortcuts) - Quick reference
-- [Troubleshooting](Troubleshooting) - Common issues and solutions
+- [Keyboard Shortcuts](10-Keyboard-Shortcuts) - Quick reference
+- [Troubleshooting](11-Troubleshooting) - Common issues and solutions
 
 ---
 
@@ -42,7 +42,7 @@ Documentation organized by the panels you see in Light Manager:
 
 **Example:**
 - See "🎬 Lighting Scenarios" panel in Blender
-- Open [Lighting Scenarios](Lighting-Scenarios) wiki page
+- Open [Lighting Scenarios](05-Lighting-Scenarios) wiki page
 - Find detailed documentation for that panel
 
 ### Documentation Structure
@@ -61,22 +61,22 @@ Each panel page includes:
 ### 🎬 Lighting Scenarios
 Create and manage multiple lighting setups in one scene. Switch between Day, Night, Studio setups instantly.
 
-**[Read the full guide →](Lighting-Scenarios)**
+**[Read the full guide →](05-Lighting-Scenarios)**
 
 ### 🌍 World Settings
 Professional HDRI workflow with Temperature and Tint controls for color grading your environment.
 
-**[Read the full guide →](World-Settings)**
+**[Read the full guide →](06-World-Settings)**
 
 ### ⚡ Batch Operations
 Perform operations on multiple lights at once. Rename, organize, and manage efficiently.
 
-**[Read the full guide →](Batch-Operations)**
+**[Read the full guide →](07-Batch-Operations)**
 
 ### 🔗 Light Linking (Blender 4.3+)
 Control which objects are affected by specific lights for advanced artistic control.
 
-**[Read the full guide →](Light-Linking)**
+**[Read the full guide →](09-Light-Linking)**
 
 ---
 
@@ -84,10 +84,10 @@ Control which objects are affected by specific lights for advanced artistic cont
 
 **New to Light Manager Pro?** Start here:
 
-1. **[Installation](Installation)** - Install the addon (5 minutes)
-2. **[Getting Started](Getting-Started)** - Learn the interface (10 minutes)
-3. **[Main Panel](Main-Panel)** - Add your first lights (5 minutes)
-4. **[Lighting Scenarios](Lighting-Scenarios)** - Create your first scenario (15 minutes)
+1. **[Installation](01-Installation)** - Install the addon (5 minutes)
+2. **[Getting Started](02-Getting-Started)** - Learn the interface (10 minutes)
+3. **[Main Panel](03-Main-Panel)** - Add your first lights (5 minutes)
+4. **[Lighting Scenarios](05-Lighting-Scenarios)** - Create your first scenario (15 minutes)
 
 **Total time to productivity: ~35 minutes**
 
@@ -121,24 +121,24 @@ Follow the panels in Blender's interface:
 ### By Task
 
 **Setting up lighting:**
-1. [Main Panel](Main-Panel) - Add lights
-2. [Lights Hierarchy](Lights-Hierarchy) - Organize lights
-3. [Collections & Colors](Collections-and-Colors) - Color code
+1. [Main Panel](03-Main-Panel) - Add lights
+2. [Lights Hierarchy](04-Lights-Hierarchy) - Organize lights
+3. [Collections & Colors](08-Collections-and-Colors) - Color code
 
 **Creating scenarios:**
-1. [Lighting Scenarios](Lighting-Scenarios) - Full workflow
-2. [Main Panel](Main-Panel) - Add lights to scenario
-3. [Lights Hierarchy](Lights-Hierarchy) - View scenario lights
+1. [Lighting Scenarios](05-Lighting-Scenarios) - Full workflow
+2. [Main Panel](03-Main-Panel) - Add lights to scenario
+3. [Lights Hierarchy](04-Lights-Hierarchy) - View scenario lights
 
 **Working with HDRI:**
-1. [World Settings](World-Settings) - Load and adjust HDRI
-2. [Lighting Scenarios](Lighting-Scenarios) - Save as scenario
-3. [World Settings](World-Settings) - Fine-tune temperature/tint
+1. [World Settings](06-World-Settings) - Load and adjust HDRI
+2. [Lighting Scenarios](05-Lighting-Scenarios) - Save as scenario
+3. [World Settings](06-World-Settings) - Fine-tune temperature/tint
 
 **Batch management:**
-1. [Batch Operations](Batch-Operations) - Select and batch rename
-2. [Collections & Colors](Collections-and-Colors) - Organize into collections
-3. [Batch Operations](Batch-Operations) - Auto-organization
+1. [Batch Operations](07-Batch-Operations) - Select and batch rename
+2. [Collections & Colors](08-Collections-and-Colors) - Organize into collections
+3. [Batch Operations](07-Batch-Operations) - Auto-organization
 
 ---
 
