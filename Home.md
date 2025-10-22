@@ -19,7 +19,7 @@ each wiki page matches a panel in Blender's N-panel sidebar, making it easy to f
 
 ---
 
-## Quick Navigation
+# Quick Navigation
 
 ### Getting Started
 - [Installation](01-Installation) - Setup and requirements
@@ -47,7 +47,7 @@ Documentation organized by the panels you see in Light Manager:
 
 ---
 
-## How to Use This Wiki
+# How to Use This Wiki
 
 ### Finding Panel Documentation
 
@@ -72,7 +72,7 @@ Each panel page includes:
 
 ---
 
-## Key Features
+# Key Features
 
 ### 🎬 Lighting Scenarios
 Create and manage multiple lighting setups in one scene. Switch between Day, Night, Studio setups instantly.
@@ -96,7 +96,7 @@ Control which objects are affected by specific lights for advanced artistic cont
 
 ---
 
-## Purchase Light Manager Pro
+# Purchase Light Manager Pro
 
 Light Manager Pro is available on:
 - [Blender Market](YOUR_BLENDER_MARKET_LINK)
