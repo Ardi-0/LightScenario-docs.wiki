@@ -109,10 +109,10 @@ Opens a popup window showing all HDRIs in your assets folder as a thumbnail grid
 Controls for the world shader, including HDRI-specific controls.
 
 HDRI Surface
-<img width="419" height="192" alt="HDRI_surface" src="https://github.com/user-attachments/assets/ec3adee7-b1ee-44a1-b3ae-aec95ffc1065" />
----
+ <img width="419" height="192" alt="HDRI_surface" src="https://github.com/user-attachments/assets/ec3adee7-b1ee-44a1-b3ae-aec95ffc1065" />
+
 Basic World Surface
-<img width="418" height="70" alt="World_surface" src="https://github.com/user-attachments/assets/a29d5cea-74df-4fcb-8ca9-21fceb22c7f5" />
+ <img width="418" height="70" alt="World_surface" src="https://github.com/user-attachments/assets/a29d5cea-74df-4fcb-8ca9-21fceb22c7f5" />
 
 #### Environment Texture
 
