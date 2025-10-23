@@ -4,7 +4,7 @@
 
 View and manage all lights in your scene, organized by collections with full visibility and render controls.
 
-### Hierarchy Overview
+## Hierarchy Overview
 
 <img width="425" height="283" alt="Light_Hierarchy_Overview" src="https://github.com/user-attachments/assets/0a74211c-d203-422d-a8c7-d8f3b32c36e1" />
 
@@ -14,7 +14,7 @@ The hierarchy shows:
 - **Collections** with nested structure
 - **Individual lights** with detailed controls
 
-### Light Count Display
+## Light Count Display
 
 #### Normal Mode
 - Shows: "Total: X lights"
@@ -25,7 +25,7 @@ The hierarchy shows:
 - X = lights in active scenario
 - Y = total lights in scene
 
-### Global Visibility Controls
+## Global Visibility Controls
 
 Located in the header row, these buttons affect ALL lights.
 
@@ -45,7 +45,7 @@ Located in the header row, these buttons affect ALL lights.
 - Affects rendering only
 - Does not affect viewport visibility
 
-### Scenario Mode Indicator
+## Scenario Mode Indicator
 
 When in Scenario Mode, you'll see a highlighted box:
 
@@ -65,7 +65,7 @@ When in Scenario Mode, you'll see a highlighted box:
 - **Action**: Exits scenario mode, shows all lights
 - **Shortcut**: Also available in Lighting Scenarios panel
 
-### Collections in Hierarchy
+## Collections in Hierarchy
 
 Collections are shown with:
 - **Collection icon**: Color-coded if collection has color tag
@@ -82,7 +82,7 @@ Collections are shown with:
 3. **Nested collections** respect parent state
 4. State is remembered during session
 
-### Individual Light Controls
+## Individual Light Controls
 
 Each light in the hierarchy shows:
 
@@ -121,7 +121,7 @@ Each light in the hierarchy shows:
 - Opens modal editing interface
 - See "Fast Light Editing" documentation for details
 
-### Scenario Filtering
+## Scenario Filtering
 
 In Scenario Mode, the hierarchy automatically filters:
 - **Shows only** lights belonging to active scenario
@@ -129,7 +129,7 @@ In Scenario Mode, the hierarchy automatically filters:
 - **Updates** when switching scenarios
 - **"No collections with lights in '[Scenario]'"** message if empty
 
-### Empty Hierarchy Messages
+## Empty Hierarchy Messages
 
 #### No Lights in Scene
 - Message: "No lights in scene"
@@ -139,7 +139,7 @@ In Scenario Mode, the hierarchy automatically filters:
 - Message: "No lights used in '[Scenario Name]'"
 - Suggestion: "Add lights and set energy > 0 or switch to another scenario"
 
-### Hierarchy Tips
+## Hierarchy Tips
 
 - **Use collections** to organize lights logically
 - **Color code collections** for visual organization
