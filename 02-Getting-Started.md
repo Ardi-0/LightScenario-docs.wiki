@@ -1,6 +1,6 @@
 ## Getting Started
 
-### Quick Start
+## Quick Start
 
 1. **Open the N-panel** (press `N` in 3D Viewport)
 2. **Click the "Light Manager" tab**
