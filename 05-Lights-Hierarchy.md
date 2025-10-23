@@ -6,6 +6,8 @@ View and manage all lights in your scene, organized by collections with full vis
 
 ### Hierarchy Overview
 
+<img width="425" height="283" alt="Light_Hierarchy_Overview" src="https://github.com/user-attachments/assets/0a74211c-d203-422d-a8c7-d8f3b32c36e1" />
+
 The hierarchy shows:
 - **Total light count** or scenario-specific count
 - **Visibility toggles** for all lights
