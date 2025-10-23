@@ -6,7 +6,9 @@ Manage your world environment and HDRI lighting with enhanced controls including
 
 ## World Selection
 
-**Template**: Standard Blender world selector
+Standard Blender world selector in N panel
+
+<img width="418" height="217" alt="World_panel" src="https://github.com/user-attachments/assets/b96911a7-9e02-4dd0-b02a-8ccb846ae436" />
 
 #### Creating a New World
 
