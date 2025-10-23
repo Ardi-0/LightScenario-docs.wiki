@@ -12,6 +12,8 @@ Standard Blender world selector in N panel
 
 #### Creating a New World
 
+<img width="421" height="59" alt="World_new" src="https://github.com/user-attachments/assets/a1eec931-7137-4cb5-9c64-1fee4aecb3cc" />
+
 1. **Click** the world dropdown (if no world exists)
 2. **Select** "New" or use the **+** button
 3. **World created** and activated
