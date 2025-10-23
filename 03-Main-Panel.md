@@ -53,6 +53,8 @@ Quick buttons to add lights to your scene.
 
 #### Scenario Context
 
+<img width="417" height="25" alt="add_lights_01" src="https://github.com/user-attachments/assets/c7c8c199-0e4d-40a1-88dd-152bd2d1a734" />
+
 When in Scenario Mode, you'll see:
 - **Info message**: "💡 New lights → '[Scenario Name]' scenario"
 - New lights automatically belong to the active scenario
