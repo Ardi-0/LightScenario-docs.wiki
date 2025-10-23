@@ -5,8 +5,9 @@
 The main panel provides core functionality for adding lights and quick access to the minimap feature.
 
 ## Minimap Lights
-<img width="420" height="80" alt="minimap_00" src="https://github.com/user-attachments/assets/8d0dad09-1d4a-4d48-8726-79cb53d06456" />
 A floating window that displays all lights in your scene with color-coded visualization.
+
+<img width="420" height="80" alt="minimap_00" src="https://github.com/user-attachments/assets/8d0dad09-1d4a-4d48-8726-79cb53d06456" />
 
 #### Creating the Minimap
 
