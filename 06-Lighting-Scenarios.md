@@ -234,62 +234,11 @@ Each scenario shows:
 - **Warning**: Cannot be undone
 - **Safe**: Does not delete light objects
 
-## Scenario Mixer
-
-**Purpose**: Combine two scenarios into a new mix
-
-The mixer allows you to blend settings from two existing scenarios.
-
-#### Accessing Scenario Mixer
-
-**Button**: "Scenario Mixer" (collapsible section)
-- **Location**: Below scenarios library
-- **Icon**: Mix/blend icon
-- **Collapsed by default**
-
-#### Using the Mixer
-
-1. **Expand** the Scenario Mixer section
-2. **Select Scenario A**: Choose first scenario to mix
-3. **Select Scenario B**: Choose second scenario to mix
-4. **Adjust slider**: 0.0 = pure A, 1.0 = pure B, 0.5 = 50/50 mix
-5. **Preview**: Scene updates in real-time as you adjust
-6. **Save Mix**: Create new scenario from the current mix
-
-**What gets mixed:**
-- **Energy values**: Interpolated between A and B
-- **Colors**: Blended between A and B colors
-- **Positions**: Interpolated (if different)
-- **Combined lights**: Union of lights from both scenarios
-
-**Slider behavior:**
-- **0.0**: Pure Scenario A
-- **0.25**: 75% A, 25% B
-- **0.5**: 50/50 mix
-- **0.75**: 25% A, 75% B
-- **1.0**: Pure Scenario B
-
-#### Saving a Mix
-
-Click **Button**: "Create Scenario current light"
-1. **Adjust slider** to desired mix
-2. **Click save button**
-3. **Enter new scenario name**
-4. **New scenario created** with blended values
-5. **Mixer stays active** for more experiments
-
-**Use cases:**
-- Sunset (mix Day + Night)
-- Transition scenarios
-- Subtle variations
-- Creative lighting experiments
-
 ## Scenario Blend A to B
 
 **Purpose**: Smooth animated transition between two scenarios
 
 <img width="417" height="271" alt="image" src="https://github.com/user-attachments/assets/8d1bb18d-a268-44d5-91f9-a9bd5bdd20d7" />
-
 
 Creates keyframed animation from one scenario to another.
 
@@ -352,6 +301,60 @@ Creates keyframed animation from one scenario to another.
 - Dramatic lighting reveals
 - Time-lapse effects
 
+## Scenario Mixer
+
+**Purpose**: Combine two scenarios into a new mix
+
+<img width="418" height="254" alt="image" src="https://github.com/user-attachments/assets/f6c349b3-9e92-4fef-9972-6765683d6597" />
+
+The mixer allows you to blend settings from two existing scenarios.
+
+#### Accessing Scenario Mixer
+
+**Button**: "Scenario Mixer" (collapsible section)
+- **Location**: Below scenarios library
+- **Icon**: Mix/blend icon
+- **Collapsed by default**
+
+#### Using the Mixer
+
+1. **Expand** the Scenario Mixer section
+2. **Select Scenario A**: Choose first scenario to mix
+3. **Select Scenario B**: Choose second scenario to mix
+4. **Adjust slider**: 0.0 = pure A, 1.0 = pure B, 0.5 = 50/50 mix
+5. **Preview**: Scene updates in real-time as you adjust
+6. **Save Mix**: Create new scenario from the current mix
+
+**What gets mixed:**
+- **Energy values**: Interpolated between A and B
+- **Colors**: Blended between A and B colors
+- **Positions**: Interpolated (if different)
+- **Combined lights**: Union of lights from both scenarios
+
+**Slider behavior:**
+- **0.0**: Pure Scenario A
+- **0.25**: 75% A, 25% B
+- **0.5**: 50/50 mix
+- **0.75**: 25% A, 75% B
+- **1.0**: Pure Scenario B
+
+#### Saving a Mix
+
+Click **Button**: "Create Scenario current light"
+1. **Adjust slider** to desired mix
+2. **Click save button**
+3. **Enter new scenario name**
+4. **New scenario created** with blended values
+5. **Mixer stays active** for more experiments
+
+**Use cases:**
+- Sunset (mix Day + Night)
+- Transition scenarios
+- Subtle variations
+- Creative lighting experiments
+
+
+
 ## Scenario Tagging System
 
 **Internal system** for tracking which lights belong to which scenarios.
@@ -372,7 +375,7 @@ Scenario data is stored in:
 - **JSON format**: Structured data for reliability
 - **Persistent**: Saved with .blend file
 
-## Scenarios Best Practices
+# Scenarios Best Practices
 
 #### Naming Conventions
 
