@@ -69,6 +69,9 @@ Opens a popup window showing all HDRIs in your assets folder as a thumbnail grid
 **First time setup** or if path not configured:
 
 1. **Warning box appears**: "⚠️ Configure HDRI assets folder"
+
+<img width="415" height="102" alt="HDRI_no_folder" src="https://github.com/user-attachments/assets/32d46e2c-64ea-4cd6-8a7a-bddccf3c11a2" />
+
 2. **Click** "Open Preferences" button
 3. **Preferences panel** opens
 4. **Find** "HDRI Assets Folder" setting
