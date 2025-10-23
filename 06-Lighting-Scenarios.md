@@ -144,6 +144,8 @@ Shows all your created scenarios with management controls.
 
 **Toggle**: Available when scenario is active
 
+<img width="420" height="278" alt="image" src="https://github.com/user-attachments/assets/6520fc2a-34a5-4d39-a68d-fa3f5a691fcd" />
+
 Automatically updates the scenario as you make changes.
 
 **How it works:**
@@ -158,6 +160,28 @@ Automatically updates the scenario as you make changes.
 - Position and rotation
 - Light type changes
 - Light settings (shadows, size, etc.)
+
+### Manual-Update Scenario
+
+**Toggle**: Available when scenario is active
+
+<img width="420" height="236" alt="image" src="https://github.com/user-attachments/assets/d8ade69f-6e7a-44bd-8f94-ed0163a21987" />
+
+Manualy updates the scenario as you make changes.
+
+**How it works:**
+- **Click ⟲ button to update the scenario
+- **Updates**: Energy, color, position, rotation, settings
+- **Recommended**: When you want to test things before updating scenario 
+- **tips**: disable auto update.
+
+**What gets updated:**
+- Light energy (including 0 for unused lights)
+- Light color
+- Position and rotation
+- Light type changes
+- Light settings (shadows, size, etc.)
+
 
 ### Switching Scenarios
 
