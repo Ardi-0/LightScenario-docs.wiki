@@ -49,6 +49,8 @@ Located in the header row, these buttons affect ALL lights.
 
 When in Scenario Mode, you'll see a highlighted box:
 
+<img width="417" height="69" alt="Light_Hierarchy_Scenario_00" src="https://github.com/user-attachments/assets/25fc76ce-a040-4860-86e1-69e6e6029e93" />
+
 #### Scenario Info Box
 - **Title**: "Scenario: [Name]"
 - **Icon**: Automatically chosen based on name:
@@ -85,6 +87,8 @@ Collections are shown with:
 ## Individual Light Controls
 
 Each light in the hierarchy shows:
+
+<img width="429" height="486" alt="Light_Hierarchy_Light_settings" src="https://github.com/user-attachments/assets/cdcbd4b8-f539-4703-a99b-ea5090e1659a" />
 
 #### Light Information
 - **Light name**: Click to select
@@ -124,6 +128,9 @@ Each light in the hierarchy shows:
 ## Scenario Filtering
 
 In Scenario Mode, the hierarchy automatically filters:
+
+<img width="422" height="151" alt="Light_Hierarchy_Scenario" src="https://github.com/user-attachments/assets/97f96240-64a3-499b-bf01-8452b395b220" />
+
 - **Shows only** lights belonging to active scenario
 - **Hides** collections with no scenario lights
 - **Updates** when switching scenarios
