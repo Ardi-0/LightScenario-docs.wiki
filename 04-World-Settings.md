@@ -4,7 +4,7 @@
 
 Manage your world environment and HDRI lighting with enhanced controls including Temperature and Tint adjustments.
 
-### World Selection
+## World Selection
 
 **Template**: Standard Blender world selector
 
@@ -21,7 +21,7 @@ Manage your world environment and HDRI lighting with enhanced controls including
 - **Click to switch**: Change active world
 - **Multiple worlds**: Store different environments
 
-### Use Nodes Toggle
+## Use Nodes Toggle
 
 **Property**: "Use Nodes" checkbox
 
@@ -40,7 +40,7 @@ Enables node-based world shading.
 
 **Recommendation**: Keep ON for HDRI workflow
 
-### HDRI Import Section
+## HDRI Import Section
 
 Enhanced HDRI loading with grid-based selection interface.
 
@@ -87,7 +87,7 @@ Opens a popup window showing all HDRIs in your assets folder as a thumbnail grid
 - `.exr` (OpenEXR)
 - Any format Blender can load as environment texture
 
-### Surface Section
+## Surface Section
 
 Controls for the world shader, including HDRI-specific controls.
 
@@ -132,7 +132,7 @@ Controls the overall brightness of the world.
 - **2.0**: Bright outdoor
 - **5.0+**: Very bright, strong shadows
 
-### HDRI Adjustment Controls
+## HDRI Adjustment Controls
 
 **Available when**: HDRI_Adjustment node group exists
 
@@ -188,7 +188,7 @@ Adjusts the green-magenta balance of the HDRI.
 - **Stylized look**: Extreme values for creative effect
 - **Match camera white balance**: Simulate camera WB shifts
 
-### HDRI Rotation
+## HDRI Rotation
 
 **Property**: Z-axis rotation
 
@@ -208,7 +208,7 @@ Rotates the HDRI around the scene.
 - Match HDRI lighting to scene composition
 - Align HDRI horizon with camera view
 
-### World Settings Workflow
+## World Settings Workflow
 
 #### Setting Up a New Environment
 
@@ -243,7 +243,7 @@ Rotates the HDRI around the scene.
 - Temperature: 0.0 to -0.3 (neutral to slightly warm)
 - Tint: Depends on desired mood
 
-### Temperature & Tint Technical Details
+## Temperature & Tint Technical Details
 
 #### Node Structure
 
@@ -273,7 +273,7 @@ Internal node group with:
 - Matches real-world color temperature behavior
 - Avoids overexposure
 
-### World Settings Tips
+## World Settings Tips
 
 #### Performance
 
