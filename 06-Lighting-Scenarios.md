@@ -165,7 +165,7 @@ Automatically updates the scenario as you make changes.
 
 **Toggle**: Available when scenario is active
 
-<img width="420" height="236" alt="image" src="https://github.com/user-attachments/assets/d8ade69f-6e7a-44bd-8f94-ed0163a21987" />
+<img width="419" height="271" alt="image" src="https://github.com/user-attachments/assets/e021808b-7ea1-4063-b1cf-84eeec59dcac" />
 
 Manualy updates the scenario as you make changes.
 
@@ -271,7 +271,7 @@ The mixer allows you to blend settings from two existing scenarios.
 
 #### Saving a Mix
 
-**Button**: "Save Current Mix as New Scenario"
+Click **Button**: "Create Scenario current light"
 1. **Adjust slider** to desired mix
 2. **Click save button**
 3. **Enter new scenario name**
@@ -287,6 +287,9 @@ The mixer allows you to blend settings from two existing scenarios.
 ### Scenario Blend A to B
 
 **Purpose**: Smooth animated transition between two scenarios
+
+<img width="417" height="271" alt="image" src="https://github.com/user-attachments/assets/8d1bb18d-a268-44d5-91f9-a9bd5bdd20d7" />
+
 
 Creates keyframed animation from one scenario to another.
 
