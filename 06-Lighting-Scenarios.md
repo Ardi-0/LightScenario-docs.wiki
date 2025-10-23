@@ -17,7 +17,11 @@ Lighting Scenarios allow you to:
 
 Collapsible section for creating and managing scenarios.
 
+<img width="421" height="115" alt="image" src="https://github.com/user-attachments/assets/5d1a59a8-aa1d-48db-abd0-7b2c400c719d" />
+
 #### Toggle Scenario Management
+
+<img width="419" height="198" alt="image" src="https://github.com/user-attachments/assets/ab04efbf-ecc8-4dd7-ae74-0e31b20cbbe2" />
 
 - **Click the header** "Scenario Management" to expand/collapse
 - **Icon**: Tool settings icon
@@ -98,7 +102,11 @@ The core system for working with scenarios.
 
 **Button**: "Enter Scenario Mode" (📁 icon)
 
+<img width="422" height="47" alt="image" src="https://github.com/user-attachments/assets/0e1c960e-4079-4a6a-a40e-32d151c79aa6" />
+
 Enters the scenario editing environment.
+
+<img width="420" height="301" alt="image" src="https://github.com/user-attachments/assets/a3dbe7a5-2d1f-45f5-b9e3-e075081ccc60" />
 
 **What happens:**
 1. **Scenarios Library** becomes available
