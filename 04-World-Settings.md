@@ -83,6 +83,9 @@ Opens a popup window showing all HDRIs in your assets folder as a thumbnail grid
 2. **Click** "Open Preferences" button
 3. **Preferences panel** opens
 4. **Find** "HDRI Assets Folder" setting
+
+<img width="485" height="336" alt="Preferences" src="https://github.com/user-attachments/assets/e0077cee-b8f4-41b3-9194-73f3391ff8aa" />
+
 5. **Click** folder icon to browse
 6. **Select** folder containing your HDRIs
 7. **Close** preferences
