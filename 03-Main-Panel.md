@@ -33,6 +33,8 @@ A floating window that displays all lights in your scene with color-coded visual
 
 Quick buttons to add lights to your scene.
 
+<img width="416" height="117" alt="add_lights" src="https://github.com/user-attachments/assets/7a6f5ebc-40af-460f-9742-b655d889ea1c" />
+
 #### Available Light Types
 
 | Button | Light Type | Use Case |
