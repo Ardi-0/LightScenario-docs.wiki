@@ -50,9 +50,9 @@ Enhanced HDRI loading with grid-based selection interface.
 
 #### Select HDRI
 
-<img width="515" height="760" alt="World_grid" src="https://github.com/user-attachments/assets/47b99883-fcc8-444e-a88d-04db0bfbc4c5" />
-
 **Button**: "Select HDRI from Grid" (large, prominent)
+
+<img width="257" height="380" alt="World_grid" src="https://github.com/user-attachments/assets/47b99883-fcc8-444e-a88d-04db0bfbc4c5" />
 
 Opens a popup window showing all HDRIs in your assets folder as a thumbnail grid.
 
