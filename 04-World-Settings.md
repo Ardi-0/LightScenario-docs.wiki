@@ -110,7 +110,6 @@ Controls for the world shader, including HDRI-specific controls.
 
 
  <img width="419" height="192" alt="HDRI_surface" src="https://github.com/user-attachments/assets/ec3adee7-b1ee-44a1-b3ae-aec95ffc1065" />
- <img width="418" height="70" alt="World_surface" src="https://github.com/user-attachments/assets/a29d5cea-74df-4fcb-8ca9-21fceb22c7f5" />
 
 #### Environment Texture
 
@@ -130,6 +129,8 @@ Controls for the world shader, including HDRI-specific controls.
 #### Background Color
 
 **Property**: Color picker for background
+
+ <img width="418" height="70" alt="World_surface" src="https://github.com/user-attachments/assets/a29d5cea-74df-4fcb-8ca9-21fceb22c7f5" />
 
 **When to use:**
 - **No HDRI**: Set solid background color
@@ -172,6 +173,8 @@ Adjusts the color temperature of the HDRI.
 - **+0.5**: Cool (shade/overcast feel)
 - **+1.0**: Maximum cool (blue tint)
 
+TIPS : Value can go up to -5 / 5 for stronger effect.
+
 **How it works:**
 - Multiply blend with warm/cool color
 - Strength: 0.3 (subtle, realistic)
@@ -196,6 +199,8 @@ Adjusts the green-magenta balance of the HDRI.
 - **0.0**: Neutral (original HDRI colors)
 - **+0.5**: Subtle magenta (warm interior feel)
 - **+1.0**: Maximum magenta tint
+
+TIPS : Value can go up to -5 / 5 for stronger effect.
 
 **How it works:**
 - Multiply blend with green/magenta color
