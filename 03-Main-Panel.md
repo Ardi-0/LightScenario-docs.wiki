@@ -4,7 +4,7 @@
 
 The main panel provides core functionality for adding lights and quick access to the minimap feature.
 
-### Minimap Lights
+## Minimap Lights
 
 A floating window that displays all lights in your scene with color-coded visualization.
 
@@ -28,7 +28,7 @@ A floating window that displays all lights in your scene with color-coded visual
 - Window position and size are remembered
 - Minimap automatically updates when lights are added/removed
 
-### Add Lights Section
+## Add Lights Section
 
 Quick buttons to add lights to your scene.
 
@@ -55,7 +55,7 @@ When in Scenario Mode, you'll see:
 - New lights automatically belong to the active scenario
 - Helps track which scenario you're building
 
-### Filter Name
+## Filter Name
 
 Search box to filter lights by name in the hierarchy.
 
