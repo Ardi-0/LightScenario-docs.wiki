@@ -4,7 +4,7 @@
 
 Create and manage multiple lighting setups in one scene. Switch between scenarios instantly without losing your work.
 
-### What are Lighting Scenarios?
+## What are Lighting Scenarios?
 
 Lighting Scenarios allow you to:
 - **Save multiple lighting setups** in one Blender file
@@ -13,7 +13,7 @@ Lighting Scenarios allow you to:
 - **Blend between scenarios** for smooth transitions
 - **Mix scenarios** to combine different lighting setups
 
-### Scenario Management Section
+## Scenario Management Section
 
 Collapsible section for creating and managing scenarios.
 
@@ -94,7 +94,7 @@ Organize lights by creating collections named after scenarios.
 - Visual grouping by scenario
 - Collection-based hide/show
 
-### Scenario Mode
+## Scenario Mode
 
 The core system for working with scenarios.
 
@@ -140,7 +140,7 @@ Shows all your created scenarios with management controls.
 - **Action**: Returns to normal view with all lights
 - **Also available**: In Lights Hierarchy when in scenario mode
 
-### Auto-Update Scenario
+## Auto-Update Scenario
 
 **Toggle**: Available when scenario is active
 
@@ -161,7 +161,7 @@ Automatically updates the scenario as you make changes.
 - Light type changes
 - Light settings (shadows, size, etc.)
 
-### Manual-Update Scenario
+## Manual-Update Scenario
 
 **Toggle**: Available when scenario is active
 
@@ -183,7 +183,7 @@ Manualy updates the scenario as you make changes.
 - Light settings (shadows, size, etc.)
 
 
-### Switching Scenarios
+## Switching Scenarios
 
 **Interface**: Scrollable list of scenario buttons
 
@@ -205,7 +205,7 @@ Each scenario shows:
 - **Unused lights** set to 0 energy (hidden from rendering)
 - **Fast**: Instant switching, no delay
 
-### Scenario Operations
+## Scenario Operations
 
 **Per-scenario actions** (available for each scenario):
 
@@ -234,7 +234,7 @@ Each scenario shows:
 - **Warning**: Cannot be undone
 - **Safe**: Does not delete light objects
 
-### Scenario Mixer
+## Scenario Mixer
 
 **Purpose**: Combine two scenarios into a new mix
 
@@ -284,7 +284,7 @@ Click **Button**: "Create Scenario current light"
 - Subtle variations
 - Creative lighting experiments
 
-### Scenario Blend A to B
+## Scenario Blend A to B
 
 **Purpose**: Smooth animated transition between two scenarios
 
@@ -352,7 +352,7 @@ Creates keyframed animation from one scenario to another.
 - Dramatic lighting reveals
 - Time-lapse effects
 
-### Scenario Tagging System
+## Scenario Tagging System
 
 **Internal system** for tracking which lights belong to which scenarios.
 
@@ -372,7 +372,7 @@ Scenario data is stored in:
 - **JSON format**: Structured data for reliability
 - **Persistent**: Saved with .blend file
 
-### Scenarios Best Practices
+## Scenarios Best Practices
 
 #### Naming Conventions
 
@@ -410,7 +410,7 @@ Good scenario names:
 - Dramatic, Soft, Neutral, Harsh
 - Mystery, Romance, Action
 
-### Scenario Limitations
+## Scenario Limitations
 
 - **Maximum scenarios**: No hard limit, but UI scrolls after ~10
 - **Light count**: Works with any number of lights
