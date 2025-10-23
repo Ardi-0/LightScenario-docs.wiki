@@ -130,7 +130,7 @@ Controls for the world shader, including HDRI-specific controls.
 
 **Property**: Color picker for background
 
- <img width="418" height="70" alt="World_surface" src="https://github.com/user-attachments/assets/a29d5cea-74df-4fcb-8ca9-21fceb22c7f5" />
+<img width="424" height="119" alt="World_surface" src="https://github.com/user-attachments/assets/a1557924-a6a3-4537-bcad-da1a878cb496" />
 
 **When to use:**
 - **No HDRI**: Set solid background color
