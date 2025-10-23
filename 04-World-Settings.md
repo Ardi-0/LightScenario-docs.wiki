@@ -94,6 +94,9 @@ Opens a popup window showing all HDRIs in your assets folder as a thumbnail grid
 **Path validation:**
 - **Folder exists**: Grid button is enabled
 - **Folder missing**: Error shown with path
+
+<img width="415" height="138" alt="HDRI_incorrect_folder_path" src="https://github.com/user-attachments/assets/12b9759e-dd01-4351-8fc7-7aed1b1d386b" />
+
 - **No path set**: Warning with preferences button
 
 **Supported formats:**
