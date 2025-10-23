@@ -48,7 +48,9 @@ Enables node-based world shading.
 
 Enhanced HDRI loading with grid-based selection interface.
 
-#### Select HDRI from Grid
+#### Select HDRI
+
+<img width="515" height="760" alt="World_grid" src="https://github.com/user-attachments/assets/47b99883-fcc8-444e-a88d-04db0bfbc4c5" />
 
 **Button**: "Select HDRI from Grid" (large, prominent)
 
