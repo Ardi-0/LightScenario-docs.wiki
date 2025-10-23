@@ -62,6 +62,8 @@ When in Scenario Mode, you'll see:
 
 Search box to filter lights by name in the hierarchy.
 
+<img width="423" height="36" alt="filter" src="https://github.com/user-attachments/assets/71485e59-b680-4acb-b4c2-3381f17de19a" />
+
 #### Using the Filter
 
 1. **Click** the search box (magnifying glass icon)
