@@ -29,6 +29,8 @@ The hierarchy shows:
 
 Located in the header row, these buttons affect ALL lights.
 
+<img width="425" height="242" alt="Light_Hierarchy_global_settings" src="https://github.com/user-attachments/assets/7c86c9aa-2a1d-4857-86e1-a770671a5415" />
+
 #### Hide/Show All Lights (Viewport)
 
 - **Icon**: Eye icon (👁️)
