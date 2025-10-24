@@ -6,7 +6,7 @@
 
 Control which objects are affected by specific lights. Create selective lighting for artistic control.
 
-### Requirements
+## Requirements
 
 **Blender version**: 4.3.0 or higher
 **Render engine**: Cycles or EEVEE Next
@@ -16,7 +16,9 @@ Control which objects are affected by specific lights. Create selective lighting
 - **Hidden** if using Workbench or other engines
 - **Visible** when requirements met
 
-### Light Linking Overview
+## Light Linking Overview
+
+<img width="418" height="162" alt="image" src="https://github.com/user-attachments/assets/8fedf5a3-8ae3-440a-b2a6-09de9ad89b5f" />
 
 Light linking allows you to:
 - **Exclude objects** from specific lights
@@ -30,16 +32,18 @@ Light linking allows you to:
 - Shadow control (block shadows on specific objects)
 - Artistic lighting (creative, non-realistic setups)
 
-### Collapsible Section
+## Collapsible Section
 
 **Header**: "🔗 Light Linking" with linked icon
+
+<img width="416" height="72" alt="image" src="https://github.com/user-attachments/assets/0efb037d-ecf0-4125-b528-bec595db730f" />
 
 **Click to expand/collapse:**
 - **Collapsed**: Clean interface
 - **Expanded**: Full controls shown
 - **Chevron icon**: Shows expansion state
 
-### Selecting a Light
+## Selecting a Light
 
 Light linking controls appear when a light is selected.
 
@@ -52,7 +56,7 @@ Light linking controls appear when a light is selected.
 - "Select a light to manage light linking"
 - Appears when no light selected
 
-### Light Linking Header
+## Light Linking Header
 
 Shows selected light information.
 
@@ -61,11 +65,13 @@ Shows selected light information.
 - **Light type icon**: Point, Spot, Sun, or Area icon
 - **Colored box**: Distinguishes from other UI
 
-### Initialize Light Linking
+## Initialize Light Linking
 
 **Required**: Before first use on a light
 
 **Button**: "Initialize Light Linking" (green/add icon)
+
+<img width="418" height="279" alt="image" src="https://github.com/user-attachments/assets/904918a5-ae2b-4950-b019-51c5313e98f6" />
 
 **What it does:**
 1. **Creates receiver collection**: Objects this light affects
@@ -81,13 +87,15 @@ Shows selected light information.
 
 **One-time action**: Only needed once per light
 
-### Light Linking Controls
+## Light Linking Controls
 
 **Available after initialization**
 
 #### Receiver Collection
 
 **What it is**: Objects that receive light from this light
+
+<img width="422" height="314" alt="image" src="https://github.com/user-attachments/assets/60e9f5e3-76de-4c99-bade-a01fbecef155" />
 
 **Controls:**
 - **Collection selector**: Choose or create collection
@@ -113,7 +121,7 @@ Shows selected light information.
 - **Not affected**: Don't receive light themselves
 - **Shadow casters**: Create shadows on receivers
 
-### Light Linking Workflow
+## Light Linking Workflow
 
 #### Basic Setup: Selective Lighting
 
@@ -159,7 +167,7 @@ Shows selected light information.
 4. **Remove from receiver collection** (if present)
 5. **Result**: Object blocks light, creates shadow, but stays dark
 
-### Light Linking Modes
+## Light Linking Modes
 
 #### Mode 1: Inclusive (Whitelist)
 
@@ -198,7 +206,7 @@ Shows selected light information.
 - Blocker: [Character_Hair]
 - Result: Light affects character and props, but not hair
 
-### Collection Management
+## Collection Management
 
 #### Creating New Collections for Linking
 
@@ -221,7 +229,7 @@ Create "Hero_Group" collection
 - Light 3 receivers: "Hero_Group"
 - Add object to "Hero_Group" → All 3 lights affect it
 
-### Light Linking Tips
+## Light Linking Tips
 
 #### Performance Considerations
 
@@ -271,7 +279,7 @@ Create "Hero_Group" collection
 2. **Empty = all objects**: Default behavior
 3. **Add objects to receiver**: To enable selective lighting
 
-### Light Linking Limitations
+## Light Linking Limitations
 
 **Blender version:**
 - **Requires 4.3+**: Feature not available in older versions
