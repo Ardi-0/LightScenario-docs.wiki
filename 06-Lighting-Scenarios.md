@@ -381,6 +381,10 @@ Click **Button**: "Create Scenario current light"
 - Energy = 0 means light not used in that scenario
 - Tags are invisible to users (automatic management)
 
+TIPS : You can change / Add / remove lights from scenarios manual in custom properties of a light 
+
+<img width="295" height="127" alt="image" src="https://github.com/user-attachments/assets/4d83e944-5c9d-4840-b01f-c2336384bb35" />
+
 #### Scenario Data Storage
 
 Scenario data is stored in:
