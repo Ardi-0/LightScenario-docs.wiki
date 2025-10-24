@@ -2,11 +2,15 @@
 
 **Location**: Fifth panel (below World Settings)
 
+<img width="421" height="391" alt="image" src="https://github.com/user-attachments/assets/8b8e9ad7-725c-4612-8fe8-0d883082c208" />
+
 Perform operations on multiple lights at once. Save time when managing complex lighting setups.
 
-### Visibility Section
+## Visibility Section
 
 Controls for showing/hiding selected lights.
+
+<img width="417" height="88" alt="image" src="https://github.com/user-attachments/assets/7e0e9747-0c88-468c-8543-370abe30c15b" />
 
 **Header**: "👁️ Visibility (X)" - X = number of selected lights
 
@@ -60,9 +64,11 @@ Controls for showing/hiding selected lights.
 
 **Tip**: Info text reminds you can use eye icons in hierarchy for individual control
 
-### Batch Rename Section
+## Batch Rename Section
 
 Powerful tools for renaming multiple lights at once.
+
+<img width="415" height="133" alt="image" src="https://github.com/user-attachments/assets/33e3bf52-bde1-4349-b2d2-aebf026f30f4" />
 
 **Header**: "🏷️ Batch Rename"
 
@@ -191,9 +197,11 @@ Same as quick "Add Collection" button, but in dialog.
 
 **Info text**: Shows "💡 X lights ready to rename"
 
-### Auto Organization Section
+## Auto Organization Section
 
 Automatically organize lights into collections.
+
+<img width="416" height="137" alt="image" src="https://github.com/user-attachments/assets/b8f19695-c549-4cc4-81db-2587687edbed" />
 
 **Header**: "🔧 Auto Organization"
 
