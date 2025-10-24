@@ -49,6 +49,9 @@ Creates a scenario from all lights currently in your scene.
 - Rotations
 - Light settings (shadow, size, etc.)
 
+Example scenario "Day"
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/23a637c2-967d-41ec-9b69-8f0b8d921e03" />
+
 #### Create Blank Scenario
 
 Two ways to create blank scenarios:
