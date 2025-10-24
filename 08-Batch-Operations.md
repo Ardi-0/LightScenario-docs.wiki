@@ -241,7 +241,7 @@ Three buttons for different organization strategies:
 
 **Button**: "By Prefix"
 
-<img width="288" height="163" alt="image" src="https://github.com/user-attachments/assets/9c745d70-278f-4449-ba67-c08dd4159040" />
+<img width="418" height="227" alt="image" src="https://github.com/user-attachments/assets/1f626223-a175-47f7-82ca-8dc3cefaf0f4" />
 
 **What it does:**
 1. **Analyzes light names** for text before `_` or space
