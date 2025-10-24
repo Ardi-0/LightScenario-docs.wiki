@@ -110,7 +110,7 @@ The core system for working with scenarios.
 
 Enters the scenario editing environment.
 
-<img width="420" height="301" alt="image" src="https://github.com/user-attachments/assets/a3dbe7a5-2d1f-45f5-b9e3-e075081ccc60" />
+<img width="420" height="304" alt="image" src="https://github.com/user-attachments/assets/394f8641-ab5b-4fb6-a237-7b409e6c3f77" />
 
 **What happens:**
 1. **Scenarios Library** becomes available
@@ -148,7 +148,7 @@ Shows all your created scenarios with management controls.
 
 **Toggle**: Available when scenario is active
 
-<img width="420" height="278" alt="image" src="https://github.com/user-attachments/assets/6520fc2a-34a5-4d39-a68d-fa3f5a691fcd" />
+<img width="421" height="301" alt="image" src="https://github.com/user-attachments/assets/c04f7970-c598-47a6-b21c-b7d84636dfcc" />
 
 Automatically updates the scenario as you make changes.
 
@@ -169,7 +169,7 @@ Automatically updates the scenario as you make changes.
 
 **Toggle**: Available when scenario is active
 
-<img width="419" height="271" alt="image" src="https://github.com/user-attachments/assets/e021808b-7ea1-4063-b1cf-84eeec59dcac" />
+<img width="419" height="302" alt="image" src="https://github.com/user-attachments/assets/a1b8a236-3ddb-4a30-9905-00be823749f5" />
 
 Manualy updates the scenario as you make changes.
 
@@ -270,9 +270,19 @@ Creates keyframed animation from one scenario to another.
 - Frame where Scenario A is at 100%
 - Default: Current frame
 
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/15399d40-50b6-44b3-a2b2-2fede3f9f429" />
+
+**Mid Frame**
+- Frame where Scenario A is at 50%
+- Frame where Scenario B is at 50%
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/f324edb6-9baf-4b92-916b-1f53336c9761" />
+
 **End Frame**
 - Frame where Scenario B is at 100%
 - Default: Start frame + duration
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/95a251f4-f4b1-4f16-aa24-9584dff5b8c8" />
 
 **Duration**
 - Number of frames for the transition
