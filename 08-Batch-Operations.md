@@ -68,7 +68,7 @@ Controls for showing/hiding selected lights.
 
 Powerful tools for renaming multiple lights at once.
 
-<img width="415" height="133" alt="image" src="https://github.com/user-attachments/assets/33e3bf52-bde1-4349-b2d2-aebf026f30f4" />
+<img width="417" height="124" alt="image" src="https://github.com/user-attachments/assets/dd732989-1a62-4e5c-a1d4-81bc29cfc9ed" />
 
 **Header**: "🏷️ Batch Rename"
 
@@ -83,6 +83,8 @@ Shows information about rename modes:
 #### Add Type Button
 
 **Action**: Adds light type prefix to selected light names
+
+<img width="515" height="301" alt="image" src="https://github.com/user-attachments/assets/fd7feb1c-c505-488e-bf7c-38093294028f" />
 
 **Examples:**
 - "KeyLight" → "SPOT_KeyLight"
@@ -100,6 +102,8 @@ Shows information about rename modes:
 
 **Action**: Adds collection name prefix to selected light names
 
+<img width="516" height="304" alt="image" src="https://github.com/user-attachments/assets/25ee2187-c496-4a02-b946-d4c939d6bc23" />
+
 **Examples:**
 - Light in "Studio_Lights" → "Studio_Lights_Light"
 - Light in "Exterior" → "Exterior_Light"
@@ -114,6 +118,8 @@ Shows information about rename modes:
 #### Advanced Rename Button
 
 **Action**: Opens comprehensive rename dialog
+
+<img width="514" height="328" alt="image" src="https://github.com/user-attachments/assets/87dd4e16-f4bb-4780-943b-3f02f05a5294" />
 
 **Button**: "Advanced Rename..." with preferences icon
 - **Scale**: Slightly larger (1.1x)
@@ -217,6 +223,8 @@ Three buttons for different organization strategies:
 
 **Button**: "By Type" with light icon
 
+<img width="421" height="267" alt="image" src="https://github.com/user-attachments/assets/0101b098-7293-4404-89c1-f901875bdc72" />
+
 **What it does:**
 1. **Creates collections** for each light type:
    - "POINT_Lights"
@@ -231,7 +239,9 @@ Three buttons for different organization strategies:
 
 ##### By Prefix
 
-**Button**: "By Prefix" with sort-alpha icon
+**Button**: "By Prefix"
+
+<img width="288" height="163" alt="image" src="https://github.com/user-attachments/assets/9c745d70-278f-4449-ba67-c08dd4159040" />
 
 **What it does:**
 1. **Analyzes light names** for text before `_` or space
@@ -248,6 +258,8 @@ Three buttons for different organization strategies:
 ##### By Suffix
 
 **Button**: "By Suffix" with sort-size icon
+
+<img width="421" height="226" alt="image" src="https://github.com/user-attachments/assets/3c9ca6ad-4851-4459-8f0f-52e8a03dcc72" />
 
 **What it does:**
 1. **Analyzes light names** for text after last `_` or space
