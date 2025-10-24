@@ -270,19 +270,19 @@ Creates keyframed animation from one scenario to another.
 - Frame where Scenario A is at 100%
 - Default: Current frame
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/15399d40-50b6-44b3-a2b2-2fede3f9f429" />
+<img width="480" height="270" alt="image" src="https://github.com/user-attachments/assets/15399d40-50b6-44b3-a2b2-2fede3f9f429" />
 
 **Mid Frame**
 - Frame where Scenario A is at 50%
 - Frame where Scenario B is at 50%
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/f324edb6-9baf-4b92-916b-1f53336c9761" />
+<img width="480" height="270" alt="image" src="https://github.com/user-attachments/assets/f324edb6-9baf-4b92-916b-1f53336c9761" />
 
 **End Frame**
 - Frame where Scenario B is at 100%
 - Default: Start frame + duration
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/95a251f4-f4b1-4f16-aa24-9584dff5b8c8" />
+<img width="480" height="270" alt="image" src="https://github.com/user-attachments/assets/95a251f4-f4b1-4f16-aa24-9584dff5b8c8" />
 
 **Duration**
 - Number of frames for the transition
