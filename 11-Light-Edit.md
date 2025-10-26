@@ -24,7 +24,7 @@ Instead of using the Properties panel:
 
 #### Step 1: Configure Preferences (First Time)
 
-1. Go to `Edit > Preferences > Add-ons > Light Manager Pro`
+1. Go to `Edit > Preferences > Add-ons > LightScenario`
 2. Find **"Light Editing"** section
 3. **Enable "Light Edit Enabled"** checkbox
 4. Configure hotkeys (optional):
@@ -38,7 +38,7 @@ Instead of using the Properties panel:
 
 **Method 1: Button**
 1. Select a light in your scene
-2. In Light Manager Pro panel, find **"Edit Light"** button
+2. In LightScenario panel, find **"Edit Light"** button
 3. Click button
 4. ✨ Edit mode starts!
 
