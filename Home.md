@@ -99,8 +99,8 @@ Control which objects are affected by specific lights for advanced artistic cont
 # Purchase Light Manager Pro
 
 Light Manager Pro is available on:
-- [Blender Market](YOUR_BLENDER_MARKET_LINK)
-- [Gumroad](YOUR_GUMROAD_LINK)
+- ???
+- ???
 
 ---
 
