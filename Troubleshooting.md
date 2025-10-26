@@ -1,13 +1,13 @@
 ## Troubleshooting
 
-Common issues and solutions for Light Manager Pro.
+Common issues and solutions for LightScenario.
 
 ### Installation Issues
 
 #### Addon doesn't appear in preferences
 
 **Symptoms:**
-- Can't find "Light Manager Pro" in addon list
+- Can't find "LightScenario" in addon list
 - Search returns no results
 
 **Solutions:**
@@ -41,10 +41,10 @@ Common issues and solutions for Light Manager Pro.
 
 ### Panel Issues
 
-#### Light Manager tab not visible
+#### LightScenario tab not visible
 
 **Symptoms:**
-- Can't find "Light Manager" tab in sidebar
+- Can't find "LightScenario" tab in sidebar
 
 **Solutions:**
 1. **Press N**: Show sidebar if hidden
@@ -322,6 +322,6 @@ These are expected behaviors, not bugs:
 
 ---
 
-*Documentation for Light Manager Pro v1.0.0*
+*Documentation for LightScenario v1.0.0*
 *© 2025 Ardidraws*
 *All rights reserved.*
