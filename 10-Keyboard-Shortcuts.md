@@ -1,16 +1,16 @@
 ## Keyboard Shortcuts
 
-Quick reference for Light Manager Pro keyboard shortcuts and related Blender shortcuts.
+Quick reference for LightScenario Pro keyboard shortcuts and related Blender shortcuts.
 
-### Light Manager Specific
+### LightScenario Specific
 
-These shortcuts work when the Light Manager panel is active:
+These shortcuts work when the LightScenario panel is active:
 
 | Shortcut | Action | Context |
 |----------|--------|---------|
-| *No custom shortcuts* | All actions via buttons | Light Manager uses button-based interface |
+| *No custom shortcuts* | All actions via buttons | LightScenario uses button-based interface |
 
-**Note**: Light Manager Pro focuses on a button-based interface for clarity and ease of use. All operations are accessible through panel buttons.
+**Note**: LightScenario Pro focuses on a button-based interface for clarity and ease of use. All operations are accessible through panel buttons.
 
 ### Blender Light Shortcuts
 
@@ -22,7 +22,7 @@ Standard Blender shortcuts useful when working with lights:
 |----------|--------|
 | `Shift + A` | Add menu (Objects → Light) |
 
-**Or use Light Manager's "Add Lights" buttons for faster workflow!**
+**Or use LightScenario's "Add Lights" buttons for faster workflow!**
 
 #### Selection
 
@@ -53,7 +53,7 @@ Standard Blender shortcuts useful when working with lights:
 
 | Shortcut | Action |
 |----------|--------|
-| `N` | Toggle sidebar (show/hide Light Manager) |
+| `N` | Toggle sidebar (show/hide LightScenario) |
 | `T` | Toggle toolbar |
 | `Z` | Shading mode pie menu |
 | `Numpad 0` | Camera view |
@@ -69,7 +69,7 @@ Standard Blender shortcuts useful when working with lights:
 
 ### Fast Light Editing (EL Integration)
 
-Light Manager Pro includes modal editing for lights with keyboard controls:
+LightScenario Pro includes modal editing for lights with keyboard controls:
 
 **To enter modal edit mode:**
 - Click the **pencil icon** next to a light in hierarchy
@@ -94,7 +94,7 @@ Recommended keyboard shortcut workflows:
 
 #### Quick Light Setup
 
-1. `Shift + A` → Light → Area (or use Light Manager button)
+1. `Shift + A` → Light → Area (or use LightScenario button)
 2. `G` + `Z` + `5` → Move 5 units up
 3. `R` + `X` + `90` → Rotate 90° on X axis
 4. `Tab` → Properties → Adjust settings
@@ -103,25 +103,25 @@ Recommended keyboard shortcut workflows:
 
 1. `A` → Select all
 2. `Shift + G` → Type → Light
-3. *Now use Light Manager's Batch Operations panel*
+3. *Now use LightScenario's Batch Operations panel*
 
 #### Collection Organization
 
 1. Select lights in viewport
 2. `M` → Create new collection
-3. *Or use Light Manager's "Collections & Colors" panel*
+3. *Or use LightScenario's "Collections & Colors" panel*
 
 #### Scenario Workflow
 
 1. Set up lights visually
-2. *Use Light Manager's "Save Lighting Scenario" button*
+2. *Use LightScenario's "Save Lighting Scenario" button*
 3. Adjust lights for next scenario
-4. *Use Light Manager's "Save Lighting Scenario" again*
+4. *Use LightScenario's "Save Lighting Scenario" again*
 5. *Switch between scenarios with buttons*
 
 ### Custom Shortcut Setup
 
-You can create custom keyboard shortcuts for Light Manager operations:
+You can create custom keyboard shortcuts for LightScenario operations:
 
 **To add custom shortcut:**
 1. **Edit → Preferences → Keymap**
@@ -143,10 +143,10 @@ You can create custom keyboard shortcuts for Light Manager operations:
 - **Frame selection**: Numpad . (period)
 - **Camera view**: Numpad 0
 
-#### Combine with Light Manager
+#### Combine with LightScenario
 
 **Don't reinvent the wheel:**
-- **Use Light Manager buttons** for light-specific operations
+- **Use LightScenario buttons** for light-specific operations
 - **Use Blender shortcuts** for selection and transformation
 - **Best of both worlds**: Fast workflow with clear interface
 
