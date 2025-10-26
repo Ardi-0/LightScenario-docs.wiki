@@ -3,7 +3,7 @@
 ## Quick Start
 
 1. **Open the N-panel** (press `N` in 3D Viewport)
-2. **Click the "Light Manager" tab**
+2. **Click the "LightScenario" tab**
 3. **Add your first light** using the "Add Lights" buttons
 4. **Explore the panels** below - each section is collapsible
 
