@@ -110,7 +110,7 @@ Need help? Resources:
 - **This Wiki**: Comprehensive documentation
 - **Platform Support**: Contact through purchase platform
 - **Email**: []
-- [Discord](https://discord.gg/DbsHCQgVp4)
+- [Discord](https://discord.gg/wDK6uujcvn)
 
 ---
 
