@@ -109,8 +109,8 @@ Light Manager Pro is available on:
 Need help? Resources:
 - **This Wiki**: Comprehensive documentation
 - **Platform Support**: Contact through purchase platform
-- **Email**: [YOUR EMAIL]
-- **Discord**: [YOUR DISCORD]
+- **Email**: []
+- **Discord**: [(https://discord.gg/NRr6Ws3Wy2)]
 
 ---
 
