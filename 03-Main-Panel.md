@@ -1,6 +1,6 @@
 ## Main Panel
 
-**Location**: Top of the Light Manager tab
+**Location**: Top of the LightScenario tab
 
 The main panel provides core functionality for adding lights and quick access to the minimap feature.
 
