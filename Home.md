@@ -1,11 +1,11 @@
-# Light Manager Pro - Documentation
+# LightScenario - Documentation
 **Version 1.0.0** | By Ardidraws
 
-Welcome to the complete documentation for Light Manager Pro!
+Welcome to the complete documentation for LightScenario!
 
 # Quick Start Guide
 
-**New to Light Manager Pro?** Start here:
+**New to LightScenario ?** Start here:
 
 1. **[Installation](01-Installation)** - Install the addon (5 minutes)
 2. **[Getting Started](02-Getting-Started)** - Learn the interface (10 minutes)
@@ -27,7 +27,7 @@ each wiki page matches a panel in Blender's N-panel sidebar, making it easy to f
 
 ### Panel Documentation
 
-Documentation organized by the panels you see in Light Manager:
+Documentation organized by the panels you see in LightScenario:
 
 - **[Main Panel](03-Main-Panel)** - Add lights, minimap, search filter
 - **[World Settings](04-World-Settings)** - HDRI and world environment
@@ -51,7 +51,7 @@ Documentation organized by the panels you see in Light Manager:
 
 ### Finding Panel Documentation
 
-1. **Open Blender** and find the Light Manager tab (press `N` if sidebar is hidden)
+1. **Open Blender** and find the LightScenario tab (press `N` if sidebar is hidden)
 2. **Look at panel name** you want to learn about
 3. **Search wiki** for that exact panel name
 4. **Read panel-specific** documentation
@@ -96,9 +96,9 @@ Control which objects are affected by specific lights for advanced artistic cont
 
 ---
 
-# Purchase Light Manager Pro
+# Purchase LightScenario Pro
 
-Light Manager Pro is available on:
+LightScenario Pro is available on:
 - ???
 - ???
 
