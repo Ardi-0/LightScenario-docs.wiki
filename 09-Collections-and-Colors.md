@@ -57,7 +57,7 @@ Displayed in a 2-column grid:
 **Visual identification:**
 - **Icon**: Color-coded collection icon
 - **Outliner**: Collection shows with color
-- **Hierarchy**: Color-coded in Light Manager
+- **Hierarchy**: Color-coded in LightScenario
 
 ### Existing Collections Section
 
