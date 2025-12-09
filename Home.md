@@ -99,8 +99,8 @@ Control which objects are affected by specific lights for advanced artistic cont
 # Purchase LightScenario Pro
 
 LightScenario Pro is available on:
-- ???
-- ???
+- [Superhive](https://superhivemarket.com/products/light-scenario?search_id=44488243)
+- [Gumroad](https://arditools.gumroad.com/l/light-scenario)
 
 ---
 
